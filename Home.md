@@ -7,6 +7,6 @@ Welcome to the Name-Jeff wiki!
 * Tianqi W. - TianqiCS
 * Joey W. - joeyUalberta
 * Ricky W. - rwang4
-* Liam  - whander
+* William A. - whander
 
 ### Project Part 2
