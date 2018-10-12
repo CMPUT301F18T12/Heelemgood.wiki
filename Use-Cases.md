@@ -9,7 +9,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Name| Record a problem |
 |Actors| Patient |
 |Description| Patient record their problems, each denoted with a title, date started, and a brief description.|
-|Related Use Cases| |
+|Related Use Cases| 01.01.02 |
 |Trigger|  |
 |Basic Flow| 1. Patient enter title, description<br> 2. Patient press record button 3. Record is saved in the system|
 |Sub Flow| |
@@ -19,11 +19,11 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.01.02 |
-|Name| Record a problem |
+|Name| Title length restriction |
 |Actors| Patient |
-|Description| Patient record their problems, each denoted with a title, date started, and a brief description.|
-|Related Use Cases| |
-|Trigger|  |
-|Basic Flow| 1. Patient enter title, description<br> 2. Patient press record button 3. Record is saved in the system|
+|Description|  The maximum length of the task/record title to be at most 30 characters.|
+|Related Use Cases| 01.01.01 |
+|Trigger| When the user is entering the title, number of words reached 30 characters|
+|Basic Flow| 1. The number of words in title reached 30 characters <br> 2. The textbox/EditText prevent user from entering more word|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
