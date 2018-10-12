@@ -10,9 +10,9 @@ Welcome to the Name-Jeff wiki!
 * William A. - whander
 
 ### Responsibilities:
-Cijie and Tianqi - UI design
-Joey and Liam - User Cases
-Yuezhou and Ricky - Project Timeline
+* Cijie and Tianqi - UI design
+* Joey and Liam - User Cases
+* Yuezhou and Ricky - Project Timeline
 
 
 ### Project Part 2
