@@ -6,7 +6,13 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|  |
-|ID|  |
-|ID|  |
-|ID|  |
-|ID|  |
+|Name|  |
+|Participating actors|  |
+|Goal|  |
+|Trigger|  |
+|Precondition| |
+|Postcondition| |
+|Basic Flow|  |
+|Alternative Flow| |
+|Exception Flow	| |
+|Includes| |
