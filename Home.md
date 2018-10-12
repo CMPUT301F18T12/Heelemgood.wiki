@@ -9,6 +9,12 @@ Welcome to the Name-Jeff wiki!
 * Ricky W. - rwang4
 * William A. - whander
 
+### Responsibilities:
+Cijie and Tianqi - UI design
+Joey and Liam - User Cases
+Yuezhou and Ricky - Project Timeline
+
+
 ### Project Part 2
 * [Use Case specifications](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/Use-Cases)
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/Interface-Mockups)
