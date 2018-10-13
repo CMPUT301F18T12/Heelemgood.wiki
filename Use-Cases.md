@@ -39,3 +39,15 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| 1. The number of words in description reached 30 characters <br> 2. The textbox/EditText will prevent user from entering more character|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.02.01 |
+|Name| See a list of problems |
+|Actors| Patient |
+|Description|Patients can see a list of their problems, with their titles, dates, and number of records.|
+|Related Use Cases| 01.01.01 |
+|Trigger| ??????|
+|Basic Flow| 1.It show a listview of their problems, which include titles,dates and number of records|
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
