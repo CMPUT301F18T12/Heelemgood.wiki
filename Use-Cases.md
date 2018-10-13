@@ -70,7 +70,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID| 01.04.01 |
 |Name| Patient delete their problem |
 |Actors| Patient |
-|Description|patient can delete a problem of theirs.|
+|Description|Patient can delete a problem of theirs.|
 |Related Use Cases| 01.02.01 |
 |Trigger|Patient touch and hold the item in the listview|
 |Basic Flow| 1.Display a list of options <br> 2.The patient chooses the "delete" option <br> 3. The problem is deleted from the database and removed from the list |
@@ -83,9 +83,9 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID| 01.05.01 |
 |Name| Add records to problem |
 |Actors| Patient |
-|Description|atient add records to one of their problem.|
+|Description|Patient can add records to one of their problems.|
 |Related Use Cases| 01.01.01 , 01.02.01 |
 |Trigger| Patient touch and hold the problem in the listview|
-|Basic Flow| 1.Display a list of option <br> 2. The patient chooses the "add record" option <br> 3. Navigagte user to 01.01.01, with no title needed|
+|Basic Flow| 1.Display a list of option <br> 2. The patient chooses the "add record" option <br> 3. Navigate user to 01.01.01, with no title needed|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
