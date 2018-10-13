@@ -89,3 +89,55 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| 1.Display a list of option <br> 2. The patient chooses the "add record" option <br> 3. Navigate user to 01.01.01, with no title needed|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.06.01 |
+|Actors| Patient|
+|Description|Patient can add an existing picture to one of their problems.|
+|Related Use Cases| 1.01.01 |
+|Basic Flow| 1. Click on the add photo button <br> 2. A list of the patients photos on the device load <br> 3. The patient clicks the wanted photo and confirms. |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.07.01 |
+|Actors| Patient|
+|Description| Patient can take a photo to add to one of their problems.| 
+|Related Use Cases| 1.01.01, 1.06.01|
+|Basic Flow| 1. Click take photo button. <br> 2. Camera is loaded <br> 3. The patient can take a photo and then confirm.|
+|Sub Flow| |
+|Alternative/Exceptional Flow| | 
+
+|Type|Description|
+|----|-----------|
+|ID| 01.08.01 |
+|Actors| User| 
+|Description|The user can enter their username and password and enter the system.|
+|Related Use Cases| None|
+|Basic Flow| 1. User enters username in correct text box. <br> 2. User enters password in correct text box. <br> 3. User is navigated to a page that asks whether the user is a care provider or patient. |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.08.02 |
+|Actors| User|
+|Description| Username and/or password is incorrect.| 
+|Related Use Cases| 1.08.02 | 
+|Trigger| The username and password combo does not match one related to an account.|
+|Basic Flow| 1. The user will fail to sign in and be redirected to the sign-in page.|
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.08.03 |
+|Actors| User|
+|Description| Account with the username does not exist.|
+|Related Use Cases| 1.08.01, 1.08.02|
+|Trigger| The user enters in a username and password for an account that does not exist. |
+|Basic Flow| 1. The user will fail to sign in and be redirected to the sign-in page.|
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
