@@ -51,3 +51,41 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| 1.It show a listview of their problems, which include titles,dates and number of records|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.03.01 |
+|Name| Patient edit details of their problem |
+|Actors| Patient |
+|Description|Patient can edit the details for any one of their problems.|
+|Related Use Cases| 01.02.01 |
+|Trigger| ??????|
+|Basic Flow| 1.???????|
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+
+|Type|Description|
+|----|-----------|
+|ID| 01.04.01 |
+|Name| Patient delete their problem |
+|Actors| Patient |
+|Description|patient can delete a problem of theirs.|
+|Related Use Cases| 01.02.01 |
+|Trigger|Patient touch and hold the item in the listview|
+|Basic Flow| 1.Display a list of options <br> 2.The patient chooses the "delete" option <br> 3. The problem is deleted from the database and removed from the list |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+
+|Type|Description|
+|----|-----------|
+|ID| 01.05.01 |
+|Name| Add records to problem |
+|Actors| Patient |
+|Description|atient add records to one of their problem.|
+|Related Use Cases| 01.01.01 , 01.02.01 |
+|Trigger| Patient touch and hold the problem in the listview|
+|Basic Flow| 1.Display a list of option <br> 2. The patient chooses the "add record" option <br> 3. Navigagte user to 01.01.01, with no title needed|
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
