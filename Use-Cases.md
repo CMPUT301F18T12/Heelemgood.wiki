@@ -24,6 +24,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|  The maximum length of the task/record title to be at most 30 characters.|
 |Related Use Cases| 01.01.01 |
 |Trigger| When the user is entering the title, number of words reached 30 characters|
-|Basic Flow| 1. The number of words in title reached 30 characters <br> 2. The textbox/EditText prevent user from entering more word|
+|Basic Flow| 1. The number of words in title reached 30 characters <br> 2. The textbox/EditText will prevent user from entering more character|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
