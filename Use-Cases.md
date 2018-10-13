@@ -141,3 +141,56 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| 1. The user will fail to sign in and be redirected to the sign-in page.|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.09.01 |
+|Actors| User|
+|Description| User wishes to create an account.|
+|Related Use Cases| 1.08.01|
+|Basic Flow| 1. User clicks on create account button. <br> 2. User is redirected to create account page.| 
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.10.01 |
+|Actors| User| 
+|Description| User enters their info and creates an account.|
+|Related Use Cases| 1.08.01, 1.09.01|
+|Basic Flow| 1.User enters their username into the correct text box. <br> 2. User enters their full name into the correct text box. <br> 3. User enters their email into the correct text box. <br> 4. The user enters their phone number into the correct text box. <br> 5. The user enters their password into the correct text box. <br> The user selects whether they are a patient or care provider. <br> 6. The user clicks on the create button. <br> 7. The user is redirected to the sign-in page. |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.10.02 |
+|Actors| User| 
+|Description| Account creation fails due to lack of requirements. |
+|Related Use Cases| 01.10.01 |
+|Trigger| One of the 5 requirements (username, full name, email, phone number, password) are not provided.|
+|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.10.03 |
+|Actors| User|
+|Description| Account creation fails due to the account already existing. |
+|Related Use Cases| 01.10.01, 01.10.02 | 
+|Trigger | The username and account type exist as an account (usernames can have one account of each user type). |
+|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.10.04 |
+|Actors| User|
+|Description| Account creation fails due to not meeting password requirements. |
+|Related Use Cases| 01.10.01, 01.10.02, 01.10.03 |
+|Trigger| The password does not meet necessary requirements (???) | 
+|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
