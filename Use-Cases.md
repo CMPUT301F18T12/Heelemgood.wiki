@@ -317,3 +317,147 @@ Describe, using detailed textual use cases, the tasks for using the application.
 <br> 7. user return the screen that a list of problem of the patient|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
