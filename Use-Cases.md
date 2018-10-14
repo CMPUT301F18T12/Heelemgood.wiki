@@ -266,3 +266,16 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow|1. User entered the title and comment<br> 2. Press add/save button.|
 |Sub Flow| 1. User didnt enter title or content (or both) <br> 2. The field that is not set are "Empty" by default|
 |Alternative/Exceptional Flow| |
+
+
+|Type|Description|
+|----|-----------|
+|ID| 02.07.01 |
+|Name|Care provider add comment record|
+|Actors| Care provider|
+|Description|As care provider, I want to add new comment records to a problem for my patients.|
+|Related Use Cases| 02.01.01|
+|Trigger|The care provider is browsing the problem in 02.01.01| 
+|Basic Flow|1.Touch and hold the problem <br> 2. Select "add comment record" <br>3. Enter the comment <br> 4. Press add button|
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
