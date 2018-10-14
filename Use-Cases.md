@@ -194,3 +194,15 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.01.01 |
+|Name| See a list of problems |
+|Actors| Patient, Care provider|
+|Description| A patient or care provider can view all the records for a given problem, including its title, description, photo, etc.|
+|Related Use Cases| 01.02.01, 07.01.01|
+|Trigger|User click on the problem in 01.02.01 or 07.01.01| 
+|Basic Flow| 1. It display a listview of record for the problem, and it include description of the record and photo |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
