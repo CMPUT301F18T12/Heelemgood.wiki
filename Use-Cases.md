@@ -203,7 +203,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| A patient or care provider can view all the records for a given problem, including its title, description, photo, etc.|
 |Related Use Cases| 01.02.01, 07.01.01|
 |Trigger|User click on the problem in 01.02.01 or 07.01.01| 
-|Basic Flow| 1. It display a listview of record for the problem, and it include description of the record and photo |
+|Basic Flow| 1. It display a listview of record for the problem, and it include title,description,photo,etc of the record |
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
 
@@ -227,6 +227,42 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|A records can have a geo-location.|
 |Related Use Cases| 01.01.01 ,01.05.01|
 |Trigger|The patient is creating/editing a record| 
-|Basic Flow|1. User press "set location" button <br> 2. It open PlacePicker, and patient choose a location <br> 3.  |
+|Basic Flow|1. User press "set location" button <br> 2. It open PlacePicker, and patient choose a location <br> 3. Return to application <br> 4. Press add/save button.|
 |Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.04.01 |
+|Name| Select body location on record|
+|Actors| Patient|
+|Description|A records can have a body-location.|
+|Related Use Cases| 01.01.01 ,01.05.01|
+|Trigger|The patient is creating/editing a record| 
+|Basic Flow|1. User choose a body location from spinner <br> 2. Press add/save button.|
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.05.01 |
+|Name| Set title and comment for record|
+|Actors| Patient|
+|Description|Patient records can have a title and comment.|
+|Related Use Cases| 01.01.01 ,01.05.01|
+|Trigger|The patient is creating/editing a record| 
+|Basic Flow|1. User entered the title and comment<br> 2. Press add/save button.|
+|Sub Flow| 1. User didnt enter title or content (or both) <br> 2. The field that is not set are "Empty" by default|
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.06.01 |
+|Name|Same as 01.05.01|
+|Actors| Patient|
+|Description|As a patient, records can have a photo.|
+|Related Use Cases| 01.01.01 ,01.05.01|
+|Trigger|The patient is creating/editing a record| 
+|Basic Flow|1. User entered the title and comment<br> 2. Press add/save button.|
+|Sub Flow| 1. User didnt enter title or content (or both) <br> 2. The field that is not set are "Empty" by default|
 |Alternative/Exceptional Flow| |
