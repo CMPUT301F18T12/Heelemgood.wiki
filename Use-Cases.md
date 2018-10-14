@@ -320,13 +320,50 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
+|ID|  03.01.01|
+|Name|Patient profile requirement|
+|Actors|Patient|
+|Description|Patient  profile have unique userid and contact information.|
+|Related Use Cases|01.09.01,01.10.01|
+|Trigger|| 
+|Basic Flow|!!!!Same as 01.10.01|
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  03.01.02|
+|Name|Patient userid requirement|
+|Actors|Patient|
+|Description|Patient userid to be at least 8 characters.|
+|Related Use Cases|01.09.01,01.10.01|
+|Trigger|The userid patient enter during the patient creation screen reached 8 character| 
+|Basic Flow|1.The textfield/edittext will prevent the user from entering more character|
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|03.01.03|
+|Name|Contact info for patient|
+|Actors|Patient|
+|Description|Patient want the contact information to include an email address and a phone number.|
+|Related Use Cases|01.09.01,01.10.01|
+|Trigger|| 
+|Basic Flow|1. User enter email address and phone number <br> 2.Create account button is pressed <br> 3. Contact is saved|
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|03.02.01|
+|Name|Patient edit contact|
+|Actors|Patient|
+|Description|As a patient can edit the contact information in my profile.|
 |Related Use Cases||
 |Trigger|| 
-|Basic Flow||
+|Basic Flow|1. Patient click user button on main screen <br> 2. New screen is displayed, showing the contact of patient
+<br> 3. User can edit the info by clicking on the edit text <br> 4. Patient click "save" button <br> 5. Patient contact is saved|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
@@ -344,49 +381,13 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
+|ID|03.03.01|
+|Name|Display contact info corresponded to the user|
+|Actors|Patient, Care provider |
+|Description|Whenever a username is shown, be able to retrieve and see its corresponding contact information.|
 |Related Use Cases||
 |Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
-
-|Type|Description|
-|----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
-
-|Type|Description|
-|----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
-
-|Type|Description|
-|----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
+|Basic Flow|1.User click on a username of user A<br> 2. A new activity is created, showing the contact info for user A|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
