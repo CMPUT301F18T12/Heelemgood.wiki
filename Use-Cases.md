@@ -206,3 +206,15 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| 1. It display a listview of record for the problem, and it include description of the record and photo |
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.02.01 |
+|Name| Add records to problem (Patient) |
+|Actors| Patient|
+|Description| Patient can add records to problems.|
+|Related Use Cases| 01.02.01|
+|Trigger|User touch and hold at the problem in 01.02.01 for a seconds.| 
+|Basic Flow| ??????? Same as 01.05.01|
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
