@@ -273,9 +273,47 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID| 02.07.01 |
 |Name|Care provider add comment record|
 |Actors| Care provider|
-|Description|As care provider, I want to add new comment records to a problem for my patients.|
+|Description|Care providers can add new comment records to a problem for their patients.|
 |Related Use Cases| 02.01.01|
 |Trigger|The care provider is browsing the problem in 02.01.01| 
 |Basic Flow|1.Touch and hold the problem <br> 2. Select "add comment record" <br>3. Enter the comment <br> 4. Press add button|
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.08.01 |
+|Name|Record have timetamp|
+|Actors|Patient|
+|Description| records have a timestamp.|
+|Related Use Cases| 01.01.01 ,01.05.01|
+|Trigger|User press the add/save button after filling in information for the record| 
+|Basic Flow|1. The system get the current time <br> 2. Time is added to the record|
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.09.01 |
+|Name|I have no idea what this means|
+|Actors|Patient|
+|Description|As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.|
+|Related Use Cases| |
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.10.01 |
+|Name|I have no idea what this means|
+|Actors|Patient, Care provider|
+|Description|A slideshow mode whereby photo records of a problem can be browsed by clicking.|
+|Related Use Cases| 01.02.01, 07.01.01|
+|Trigger|The user is browsing the list of problem of the patient| 
+|Basic Flow|1. Touch and hold at the problem <br> 2. Select "Slideshows" <br> 3. Shows the first image in the problem 
+<br> 4. User click the image <br> 5. Next Image is shown <br> 6. Repeat step 4,5 until the last image
+<br> 7. user return the screen that a list of problem of the patient|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
