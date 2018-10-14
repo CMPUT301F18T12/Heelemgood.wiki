@@ -218,3 +218,15 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| ??????? Same as 01.05.01|
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 02.03.01 |
+|Name| Select location on record|
+|Actors| Patient|
+|Description|A records can have a geo-location.|
+|Related Use Cases| 01.01.01 ,01.05.01|
+|Trigger|The patient is creating/editing a record| 
+|Basic Flow|1. User press "set location" button <br> 2. It open PlacePicker, and patient choose a location <br> 3.  |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
