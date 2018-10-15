@@ -393,37 +393,40 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
+|ID| 04.01.01|
+|Name|Search problem/record by keyword|
+|Actors|Patient, care provider|
+|Description|patient or care provider can specify a set of keywords, and search for all problems or records that contains all the keywords.|
+|Related Use Cases|04.02.01|
 |Trigger|| 
-|Basic Flow||
+|Basic Flow|1. User enter the keywords, each delimited by space<br> 2. User click the search button 
+<br> 3. Display a list of problem that contain the keywords or problem that have record contain the keywords|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
+|ID|04.02.01|
+|Name|Search problem/record by geolocation|
+|Actors|Patient, Care provider|
+|Description|Patient or care provider can specify a set of keywords, and search for all problems or records that are near a particular Geo-location.|
+|Related Use Cases|04.01.01|
 |Trigger|| 
-|Basic Flow||
+|Basic Flow|1. User click on the "map" button next to search bar<br> 2. GeoPicker is opened <br>
+<br>3.User pick a location and return back to application <br> 4. User click search button <br>5. Display a list of problem that contain the keywords or problem that have record contain the keywords, and they have to be near 1km of the location|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
+|ID|US 04.03.01|
+|Name|Search by body-location|
+|Actors|Patient, Care-provider|
+|Description|patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.|
+|Related Use Cases|04.02.01,04.01.01|
 |Trigger|| 
-|Basic Flow||
+|Basic Flow|1.User clicked on the "body" button next to the search bar <br> 2. A new activity is created showing an body part <br> 3. User chooses a body part <br> 4. user press continune <br> 5. Back to search/main screen <br>
+6. User press search <br> 7. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
