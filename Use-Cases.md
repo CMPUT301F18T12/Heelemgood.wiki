@@ -116,7 +116,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors| User| 
 |Description|The user can enter their username and password and enter the system.|
 |Related Use Cases| None|
-|Basic Flow| 1. User enters username in correct text box. <br> 2. User enters password in correct text box. <br> 3. User is navigated to a page that asks whether the user is a care provider or patient. |
+|Basic Flow| 1. User enters username in correct text box. <br> 2. User enters password in correct text box. <br> 3. User is navigated either to a page that asks whether the user is a care provider or patient (if the username is linked to an account with both) or directly to the short history page. |
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
 
@@ -191,6 +191,16 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Account creation fails due to not meeting password requirements. |
 |Related Use Cases| 01.10.01, 01.10.02, 01.10.03 |
 |Trigger| The password does not meet necessary requirements (???) | 
+|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
+|Sub Flow| |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 01.10.05 |
+|Actors| User|
+|Description| Account creation fails due to not reaching username requirements. |
+|Trigger|The username is not at least 8 characters long.|
 |Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
 |Sub Flow| |
 |Alternative/Exceptional Flow| |
@@ -432,25 +442,37 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
+|ID|04.04.01  |
+|Name|Log Out|
+|Actors|User|
+|Description|The user can click on the user button in the bottom right corner of the screen to log out and be redirected to the sign in page. |
+|Related Use Cases| 01.08.01|
+|Trigger|User button clicked| 
+|Basic Flow|1. User is logged out and redirected to sign-in page.|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
+|ID| 04.05.01 |
+|Name| Home page.|
+|Actors| User|
+|Description| Clicking on the home button redirects the user to the page with the short version of the history list and the create record button. |
+|Related Use Cases| 02.01.01|
+|Trigger| Home button clicked | 
+|Basic Flow| 1. User is redirected to the first page shown after signing in.|
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID| 04.06.01 |
+|Name| History Button|
+|Actors| User|
+|Description| Clicking on the history button loads a page where the patients entire history can be viewed, searched, and edited. |
+|Related Use Cases| 02.01.01|
+|Trigger| History button clicked.| 
+|Basic Flow| 1. The user is redirected to a more complicated history page.|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
