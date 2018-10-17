@@ -405,7 +405,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID|06.01.01 |
 |Name|View list of patients|
 |Actors|Care provider|
-|Description|Care provi|
+|Description|Care provider can view a list of patient|
 |Related Use Cases||
 |Trigger|| 
 |Basic Flow||
@@ -414,10 +414,118 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.02 |
+|Name|View patients problem|
+|Actors|Care provider|
+|Description|Care provider can view assigned patients problem.|
+|Related Use Cases|06.01.01|
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.03 |
+|Name|Comment on patient' problem|
+|Actors|Care provider|
+|Description|Care provider can add comment records to their patient' problem.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|07.01.01 |
+|Name|Assign patients|
+|Actors|Care provider|
+|Description|Care provider can add patients that they are assigned to.|
 |Related Use Cases||
 |Trigger|| 
 |Basic Flow||
