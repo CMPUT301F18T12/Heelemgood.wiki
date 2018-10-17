@@ -11,10 +11,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Patient record their problems, each denoted with a title, date started, and a brief description.|
 |Related Use Cases| 01.01.02 |
 |Trigger|  |
-|Basic Flow| 1. Patient enter title, description<br> 2. Patient press record button 3. Record is saved in the system|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
-
+|Basic Flow| 1. Patient enter title, description<br> 2. Patient press record button <br> 3. Record is saved in the system|
 
 |Type|Description|
 |----|-----------|
@@ -24,9 +21,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|  The maximum length of the task/record title to be at most 30 characters.|
 |Related Use Cases| 01.01.01 |
 |Trigger| When the user is entering the title, number of words reached 30 characters|
-|Basic Flow| 1. The number of words in title reached 30 characters <br> 2. The textbox/EditText will prevent user from entering more character|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. The number of words in title reached 30 characters <br> 2. The textbox/EditText will prevent user from entering more characters. |
+
 
 |Type|Description|
 |----|-----------|
@@ -36,9 +32,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|The maximum length of the task description to be at most 300 characters.|
 |Related Use Cases| 01.01.01 |
 |Trigger| When the user is entering the description, and the number of words reached 300 characters|
-|Basic Flow| 1. The number of words in description reached 30 characters <br> 2. The textbox/EditText will prevent user from entering more character|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. The number of words in description reached 30 characters <br> 2. The textbox/EditText will prevent user from entering more characters. |
 
 |Type|Description|
 |----|-----------|
@@ -48,9 +42,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|Patients can see a list of their problems, with their titles, dates, and number of records.|
 |Related Use Cases| 01.01.01 |
 |Trigger| ??????|
-|Basic Flow| 1.It show a listview of their problems, which include titles,dates and number of records|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1.It show a listview of their problems, which includes titles, dates, and number of records.|
 
 |Type|Description|
 |----|-----------|
@@ -59,10 +51,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors| Patient |
 |Description|Patient can edit the details for any one of their problems.|
 |Related Use Cases| 01.02.01 |
-|Trigger| ??????|
-|Basic Flow| 1.???????|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Trigger| Clicking the edit button after selecting a problem in the listview. |
+|Basic Flow| 1. Patient selects their problem on the listview. <br> 2. Patient selects the edit button. <br> 3. The system loads a version of the create problem screen with the information already entered. <br> 4. The patient can edit their information in the text boxes. <br> 5. The patient clicks confirm. <br> 6. The system saves the information to the problem. <br> 7. The system loads the previous screen. |
 
 
 |Type|Description|
@@ -73,10 +63,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|Patient can delete a problem of theirs.|
 |Related Use Cases| 01.02.01 |
 |Trigger|Patient touch and hold the item in the listview|
-|Basic Flow| 1.Display a list of options <br> 2.The patient chooses the "delete" option <br> 3. The problem is deleted from the database and removed from the list |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
-
+|Basic Flow| 1.Display a list of options <br> 2.The patient chooses the "delete" option <br> 3. The problem is deleted from the database and removed from the list. |
 
 |Type|Description|
 |----|-----------|
@@ -87,8 +74,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 01.01.01 , 01.02.01 |
 |Trigger| Patient touch and hold the problem in the listview|
 |Basic Flow| 1.Display a list of option <br> 2. The patient chooses the "add record" option <br> 3. Navigate user to 01.01.01, with no title needed|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -97,8 +82,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|Patient can add an existing picture to one of their problems.|
 |Related Use Cases| 1.01.01 |
 |Basic Flow| 1. Click on the add photo button <br> 2. A list of the patients photos on the device load <br> 3. The patient clicks the wanted photo and confirms. |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -106,9 +89,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors| Patient|
 |Description| Patient can take a photo to add to one of their problems.| 
 |Related Use Cases| 1.01.01, 1.06.01|
-|Basic Flow| 1. Click take photo button. <br> 2. Camera is loaded <br> 3. The patient can take a photo and then confirm.|
-|Sub Flow| |
-|Alternative/Exceptional Flow| | 
+|Basic Flow| 1. Click take photo button. <br> 2. System loads the camera. <br> 3. The patient can take a photo and then confirm. <br> 4. The system saves the photo. <br> 5. The system loads the previous screen.|
 
 |Type|Description|
 |----|-----------|
@@ -116,9 +97,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors| User| 
 |Description|The user can enter their username and password and enter the system.|
 |Related Use Cases| None|
-|Basic Flow| 1. User enters username in correct text box. <br> 2. User enters password in correct text box. <br> 3. User is navigated either to a page that asks whether the user is a care provider or patient (if the username is linked to an account with both) or directly to the short history page. |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. User enters username in correct text box. <br> 2. User enters password in correct text box. <br> 3. System navigates either to a page that asks whether the user is a care provider or patient (if the username is linked to an account with both) or directly to the short history page. |
 
 |Type|Description|
 |----|-----------|
@@ -127,9 +106,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Username and/or password is incorrect.| 
 |Related Use Cases| 1.08.02 | 
 |Trigger| The username and password combo does not match one related to an account.|
-|Basic Flow| 1. The user will fail to sign in and be redirected to the sign-in page.|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System notifies the user that the username and password combination is incorrect. <br> 2. System navigates back to sign-in page. |
 
 |Type|Description|
 |----|-----------|
@@ -138,9 +115,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Account with the username does not exist.|
 |Related Use Cases| 1.08.01, 1.08.02|
 |Trigger| The user enters in a username and password for an account that does not exist. |
-|Basic Flow| 1. The user will fail to sign in and be redirected to the sign-in page.|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System notifies user that the account does not exist. <br> 2. System navigates back to sign-in page. |
 
 |Type|Description|
 |----|-----------|
@@ -148,9 +123,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors| User|
 |Description| User wishes to create an account.|
 |Related Use Cases| 1.08.01|
-|Basic Flow| 1. User clicks on create account button. <br> 2. User is redirected to create account page.| 
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. User clicks on create account button. <br> 2. System redirects to the create account page.| 
 
 |Type|Description|
 |----|-----------|
@@ -158,9 +131,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors| User| 
 |Description| User enters their info and creates an account.|
 |Related Use Cases| 1.08.01, 1.09.01|
-|Basic Flow| 1.User enters their username into the correct text box. <br> 2. User enters their full name into the correct text box. <br> 3. User enters their email into the correct text box. <br> 4. The user enters their phone number into the correct text box. <br> 5. The user enters their password into the correct text box. <br> The user selects whether they are a patient or care provider. <br> 6. The user clicks on the create button. <br> 7. The user is redirected to the sign-in page. |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1.User enters their username into the correct text box. <br> 2. User enters their full name into the correct text box. <br> 3. User enters their email into the correct text box. <br> 4. The user enters their phone number into the correct text box. <br> 5. The user enters their password into the correct text box. <br> The user selects whether they are a patient or care provider. <br> 6. The user clicks on the create button. <br> 7. System notifies user that the account was created successfully. <br> 8. System adds the account to the database. <br> 9. System redirects to the sign-in page. |
 
 |Type|Description|
 |----|-----------|
@@ -169,9 +140,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Account creation fails due to lack of requirements. |
 |Related Use Cases| 01.10.01 |
 |Trigger| One of the 5 requirements (username, full name, email, phone number, password) are not provided.|
-|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System notifies user that the requirements were not met and that account creation failed. <br> 2. System redirects to create account page. |
 
 |Type|Description|
 |----|-----------|
@@ -180,9 +149,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Account creation fails due to the account already existing. |
 |Related Use Cases| 01.10.01, 01.10.02 | 
 |Trigger | The username and account type exist as an account (usernames can have one account of each user type). |
-|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System notifies the user that the account already exists and that account creation failed. <br> 2. System redirects to the create account page. |
+
 
 |Type|Description|
 |----|-----------|
@@ -191,9 +159,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Account creation fails due to not meeting password requirements. |
 |Related Use Cases| 01.10.01, 01.10.02, 01.10.03 |
 |Trigger| The password does not meet necessary requirements (???) | 
-|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System notifies user that the password requirements were not met and that account creation failed. <br> 2. System navigates to account creation page. |
 
 |Type|Description|
 |----|-----------|
@@ -201,21 +167,18 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors| User|
 |Description| Account creation fails due to not reaching username requirements. |
 |Trigger|The username is not at least 8 characters long.|
-|Basic Flow| 1. User is redirected to the account creation page and the account creation fails. |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System notifies user that the username requirements were not met and that account creation failed. <br> 2. System navigates to account creation |
 
 |Type|Description|
 |----|-----------|
 |ID| 02.01.01 |
 |Name| See a list of problems |
-|Actors| Patient, Care provider|
+|Actors| User|
 |Description| A patient or care provider can view all the records for a given problem, including its title, description, photo, etc.|
 |Related Use Cases| 01.02.01, 07.01.01|
 |Trigger|User click on the problem in 01.02.01 or 07.01.01| 
 |Basic Flow| 1. It display a listview of record for the problem, and it include title,description,photo,etc of the record |
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+
 
 |Type|Description|
 |----|-----------|
@@ -226,8 +189,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 01.02.01|
 |Trigger|User touch and hold at the problem in 01.02.01 for a seconds.| 
 |Basic Flow| ??????? Same as 01.05.01|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -237,9 +198,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|A records can have a geo-location.|
 |Related Use Cases| 01.01.01 ,01.05.01|
 |Trigger|The patient is creating/editing a record| 
-|Basic Flow|1. User press "set location" button <br> 2. It open PlacePicker, and patient choose a location <br> 3. Return to application <br> 4. Press add/save button.|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
+|Basic Flow|1. User presses "set location" button <br> 2. System opens PlacePicker, and patient chooses a location <br> 3. System returns to application <br> 4. User clicks add/save button. <br> 5. System stores the information in the database. <br> 6. System navigates to next page. |
+
 
 |Type|Description|
 |----|-----------|
@@ -250,8 +210,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 01.01.01 ,01.05.01|
 |Trigger|The patient is creating/editing a record| 
 |Basic Flow|1. User choose a body location from spinner <br> 2. Press add/save button.|
-|Sub Flow| |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -263,7 +221,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger|The patient is creating/editing a record| 
 |Basic Flow|1. User entered the title and comment<br> 2. Press add/save button.|
 |Sub Flow| 1. User didnt enter title or content (or both) <br> 2. The field that is not set are "Empty" by default|
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -275,7 +232,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger|The patient is creating/editing a record| 
 |Basic Flow|1. User entered the title and comment<br> 2. Press add/save button.|
 |Sub Flow| 1. User didnt enter title or content (or both) <br> 2. The field that is not set are "Empty" by default|
-|Alternative/Exceptional Flow| |
 
 
 |Type|Description|
@@ -287,8 +243,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 02.01.01|
 |Trigger|The care provider is browsing the problem in 02.01.01| 
 |Basic Flow|1.Touch and hold the problem <br> 2. Select "add comment record" <br>3. Enter the comment <br> 4. Press add button|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -299,8 +253,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 01.01.01 ,01.05.01|
 |Trigger|User press the add/save button after filling in information for the record| 
 |Basic Flow|1. The system get the current time <br> 2. Time is added to the record|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+
 
 |Type|Description|
 |----|-----------|
@@ -325,8 +278,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow|1. Touch and hold at the problem <br> 2. Select "Slideshows" <br> 3. Shows the first image in the problem 
 <br> 4. User click the image <br> 5. Next Image is shown <br> 6. Repeat step 4,5 until the last image
 <br> 7. user return the screen that a list of problem of the patient|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -349,8 +300,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases|01.09.01,01.10.01|
 |Trigger|The userid patient enter during the patient creation screen reached 8 character| 
 |Basic Flow|1.The textfield/edittext will prevent the user from entering more character|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -361,8 +310,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases|01.09.01,01.10.01|
 |Trigger|| 
 |Basic Flow|1. User enter email address and phone number <br> 2.Create account button is pressed <br> 3. Contact is saved|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -374,20 +321,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger|| 
 |Basic Flow|1. Patient click user button on main screen <br> 2. New screen is displayed, showing the contact of patient
 <br> 3. User can edit the info by clicking on the edit text <br> 4. Patient click "save" button <br> 5. Patient contact is saved|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
-|Type|Description|
-|----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -398,8 +332,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases||
 |Trigger|| 
 |Basic Flow|1.User click on a username of user A<br> 2. A new activity is created, showing the contact info for user A|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -409,10 +341,9 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|patient or care provider can specify a set of keywords, and search for all problems or records that contains all the keywords.|
 |Related Use Cases|04.02.01|
 |Trigger|| 
-|Basic Flow|1. User enter the keywords, each delimited by space<br> 2. User click the search button 
+|Basic Flow|1. User enter the keywords, each delimited by space <br> 2. User click the search button 
 <br> 3. Display a list of problem that contain the keywords or problem that have record contain the keywords|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+
 
 |Type|Description|
 |----|-----------|
@@ -424,8 +355,6 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger|| 
 |Basic Flow|1. User click on the "map" button next to search bar<br> 2. GeoPicker is opened <br>
 <br>3.User pick a location and return back to application <br> 4. User click search button <br>5. Display a list of problem that contain the keywords or problem that have record contain the keywords, and they have to be near 1km of the location|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
@@ -437,8 +366,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger|| 
 |Basic Flow|1.User clicked on the "body" button next to the search bar <br> 2. A new activity is created showing an body part <br> 3. User chooses a body part <br> 4. user press continune <br> 5. Back to search/main screen <br>
 6. User press search <br> 7. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+
 
 |Type|Description|
 |----|-----------|
@@ -448,9 +376,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|The user can click on the user button in the bottom right corner of the screen to log out and be redirected to the sign in page. |
 |Related Use Cases| 01.08.01|
 |Trigger|User button clicked| 
-|Basic Flow|1. User is logged out and redirected to sign-in page.|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+|Basic Flow|1. System logs the user out. <br> 2. System redirects to sign-in page.|
+
 
 |Type|Description|
 |----|-----------|
@@ -460,9 +387,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Clicking on the home button redirects the user to the page with the short version of the history list and the create record button. |
 |Related Use Cases| 02.01.01|
 |Trigger| Home button clicked | 
-|Basic Flow| 1. User is redirected to the first page shown after signing in.|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System redirects to the first page shown after signing in.|
+
 
 |Type|Description|
 |----|-----------|
@@ -472,9 +398,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Clicking on the history button loads a page where the patients entire history can be viewed, searched, and edited. |
 |Related Use Cases| 02.01.01|
 |Trigger| History button clicked.| 
-|Basic Flow| 1. The user is redirected to a more complicated history page.|
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+|Basic Flow| 1. System redirects to a more complicated history page.|
 
 |Type|Description|
 |----|-----------|
@@ -482,6 +406,18 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Name|View list of patients|
 |Actors|Care provider|
 |Description|Care provi|
+|Related Use Cases||
+|Trigger|| 
+|Basic Flow||
+|Sub Flow|  |
+|Alternative/Exceptional Flow| |
+
+|Type|Description|
+|----|-----------|
+|ID|  |
+|Name||
+|Actors||
+|Description||
 |Related Use Cases||
 |Trigger|| 
 |Basic Flow||
