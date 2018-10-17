@@ -478,10 +478,10 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|  |
-|Name||
-|Actors||
-|Description||
+|ID|06.01.01 |
+|Name|View list of patients|
+|Actors|Care provider|
+|Description|Care provi|
 |Related Use Cases||
 |Trigger|| 
 |Basic Flow||
