@@ -11,7 +11,7 @@ Welcome to the Name-Jeff wiki!
 
 ### Responsibilities:
 * Cijie and Tianqi - UI design
-* Joey and Liam - User Cases
+* Joey and William - User Cases
 * Yuezhou and Ricky - Project Timeline
 
 
