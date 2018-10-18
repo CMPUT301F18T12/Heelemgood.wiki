@@ -450,84 +450,32 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|07.01.01 |
-|Name|Assign patients|
-|Actors|Care provider|
-|Description|Care provider can add patients that they are assigned to.|
+|ID|08.01.01 |
+|Name|Add/edit while offline|
+|Actors|Patient|
+|Description| Patient can add or edit problems and records while off the network, and have these changes synchronized once patient regain connectivity.|
 |Related Use Cases||
-|Trigger|| 
-|Basic Flow||
+|Trigger||
+|Pre-condition|The patient is offline| 
+|Basic Flow|1. Patient add/edit problem <br> 2. Program prompt a message "will be added once reconnected to server"<br> 3. Return patient to Program <br> 4.save the request in a file <br> 5. Wait for reconnection <br>
+6. Send the request to the server <br> 7. Record create/modified in the server|
 |Sub Flow|  |
 |Alternative/Exceptional Flow| |
 
 |Type|Description|
 |----|-----------|
-|ID|07.01.01 |
-|Name|Assign patients|
-|Actors|Care provider|
-|Description|Care provider can add patients that they are assigned to.|
+|ID|09.01.01 |
+|Name|Attach photograph to an existed record|
+|Actors|Patient|
+|Description|Patient can attach one or more photographs as further viewable details to a record of their.|
 |Related Use Cases||
 |Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+|Pre-condition|Patient is login|
+|Post-condition|Photo is attached to the record|
+|Basic Flow|1. Touch and hold at the record <br> 2. Choose attach photo option <br> 3. A new intent is created, letting patient choose a file<br> 4. user chooses an image <br> 5. The image is added to the record<br> 6. user return to the original screen|
+|Sub Flow| |
+|Alternative/Exceptional Flow|1. Show  |
 
-|Type|Description|
-|----|-----------|
-|ID|07.01.01 |
-|Name|Assign patients|
-|Actors|Care provider|
-|Description|Care provider can add patients that they are assigned to.|
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
 
-|Type|Description|
-|----|-----------|
-|ID|07.01.01 |
-|Name|Assign patients|
-|Actors|Care provider|
-|Description|Care provider can add patients that they are assigned to.|
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
-
-|Type|Description|
-|----|-----------|
-|ID|07.01.01 |
-|Name|Assign patients|
-|Actors|Care provider|
-|Description|Care provider can add patients that they are assigned to.|
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
-
-|Type|Description|
-|----|-----------|
-|ID|07.01.01 |
-|Name|Assign patients|
-|Actors|Care provider|
-|Description|Care provider can add patients that they are assigned to.|
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
-
-|Type|Description|
-|----|-----------|
-|ID|07.01.01 |
-|Name|Assign patients|
-|Actors|Care provider|
-|Description|Care provider can add patients that they are assigned to.|
-|Related Use Cases||
-|Trigger|| 
-|Basic Flow||
-|Sub Flow|  |
-|Alternative/Exceptional Flow| |
+Note:
+US 09.01.02 is included as an alternative flow  of 09.01.01
