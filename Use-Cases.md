@@ -280,8 +280,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description|As a patient can edit the contact information in my profile.|
 |Related Use Cases|...|
 |Trigger|...| 
-|Basic Flow|1. Patient click user button on main screen <br> 2. New screen is displayed, showing the contact of patient
-<br> 3. User can edit the info by clicking on the edit text <br> 4. Patient click "save" button <br> 5. Patient contact is saved|
+|Basic Flow|1. Patient click user button on main screen <br> 2. New screen is displayed, showing the contact of patient <br> 3. User can edit the info by clicking on the edit text <br> 4. Patient click "save" button <br> 5. Patient contact is saved|
 
 
 |Type|Description|
