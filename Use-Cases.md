@@ -241,8 +241,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition| User logged in and viewing the history|
 |Post-condition| User views a slideshow.|
 |Trigger|The user is browsing the list of problem of the patient| 
-|Basic Flow| 1. Touch and hold at the problem <br> 2. Select "Slideshows" <br> 3. Shows the first image in the problem <br> 4. User click the image <br> 5. Next Image is shown <br> 6. Repeat step 4,5 until the last image
-<br> 7. user return the screen that a list of problem of the patient|
+|Basic Flow| 1. Touch and hold at the problem <br> 2. Select "Slideshows" <br> 3. Shows the first image in the problem <br> 4. User click the image <br> 5. Next Image is shown <br> 6. Repeat step 4,5 until the last image <br> 7. user return the screen that a list of problem of the patient|
 
 *DISCUSS THIS WITH UI GROUP (NOT IN UI)*
 
@@ -318,12 +317,11 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition| User is logged in and on the map page.|
 |Post-condition| System displays all records with the search location.|
 |Trigger| Location entered into the search bar.| 
-|Basic Flow|1. User click on the "map" button next to search bar<br> 2. GeoPicker is opened 
-<br>3.User pick a location and return back to application <br> 4. User click search button <br> 5. Display a list of problem that contain the keywords or problem that have record contain the keywords, and they have to be near 1km of the location|
+|Basic Flow|1. User click on the "map" button next to search bar <br> 2. GeoPicker is opened <br> 3.User pick a location and return back to application <br> 4. User click search button <br> 5. Display a list of problem that contain the keywords or problem that have record contain the keywords, and they have to be near 1km of the location|
 
 |Type|Description|
 |----|-----------|
-|ID|US 04.03.01|
+|ID| 04.03.01|
 |Name|Search by body-location|
 |Actors|Patient, Care-provider|
 |Description|patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.|
@@ -331,8 +329,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition| User is logged in and creating/editing a record.|
 |Post-condition| System stores the selected body part in the record.|
 |Trigger| User clicks on add body part button.| 
-|Basic Flow|1.User clicked on the "body" button next to the search bar <br> 2. A new activity is created showing an body part <br> 3. User chooses a body part <br> 4. user press continune <br> 5. Back to search/main screen <br>
-6. User press search <br> 7. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
+|Basic Flow|1.User clicked on the "body" button next to the search bar <br> 2. A new activity is created showing an body part <br> 3. User chooses a body part <br> 4. user press continune <br> 5. Back to search/main screen <br> 6. User press search <br> 7. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
 
 
 |Type|Description|
@@ -431,8 +428,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases||
 |Trigger||
 |Pre-condition|The patient is offline| 
-|Basic Flow|1. Patient add/edit problem <br> 2. Program prompt a message "will be added once reconnected to server"<br> 3. Return patient to Program <br> 4.save the request in a file <br> 5. Wait for reconnection <br>
-6. Send the request to the server <br> 7. Record create/modified in the server|
+|Basic Flow|1. Patient add/edit problem <br> 2. Program prompt a message "will be added once reconnected to server" <br> 3. Return patient to Program <br> 4.save the request in a file <br> 5. Wait for reconnection <br> 6. Send the request to the server <br> 7. Record create/modified in the server|
 
 
 |Type|Description|
