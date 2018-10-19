@@ -16,9 +16,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Basic Flow| 1. Program show an body image <br> 2. Patient select a point on body location <br> 3. Patient press continue <br> 4. A new screen is shown, allowing user to enter record title, problem name, description, and images, geo location <br> 5. Patient enter record title, problem name, description,geo location and images. <br> 6. Patient press record button <br> 7. The problem and record is saved in the server|
 |Sub flow| 3.1. User press add ‘+’ on image <br>  3.12. A new intent is created, allowing user to choose image<br> 3.13. Image is included in the request|
 |Exceptions| 1. Number of title characters hits max length (30 characters).<br> 2. Number of description characters hits max length (300 characters). <br>3. The patient have no internet access |
-|Alternate Flow| E1. The textbox for title prevents the user from entering any more characters. <br>
-E2. The textbox for description prevents the user from entering any more characters. 
-<br> E3. The request is saved in a temporary file <br>   1. App prompt a message “Record will be created once internet connection is established”<br> 2. User press “ok” <br> 3. Return user to main screen <br> 4. Application wait for internet connection <br> 5. Once internet established, record and problem is added to the server <br> 6. The temporary file will be deleted from user system.| 
+|Alternate Flow| E1. The textbox for title prevents the user from entering any more characters. <br> E2. The textbox for description prevents the user from entering any more characters. <br> E3. The request is saved in a temporary file <br> 1. App prompt a message “Record will be created once internet connection is established”<br> 2. User press “ok” <br> 3. Return user to main screen <br> 4. Application wait for internet connection <br> 5. Once internet established, record and problem is added to the server <br> 6. The temporary file will be deleted from user system.| 
 
 
 |Type|Description|
