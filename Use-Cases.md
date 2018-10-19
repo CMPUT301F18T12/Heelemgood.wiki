@@ -14,11 +14,11 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Post-condition|Problem is created, and a record corresponding to it is created|
 |Trigger| Patient press create record button on the main screen |
 |Basic Flow| 1. Program show an body image <br> 2. Patient select a point on body location <br> 3. Patient press continue <br> 4. A new screen is shown, allowing user to enter record title, problem name, description, and images, geo location <br> 5. Patient enter record title, problem name, description,geo location and images. <br> 6. Patient press record button <br> 7. The problem and record is saved in the server|
-|Sub flow| 3.1. User press add ‘+’ on image <br>  3.12. A new intent is created, allowing user to choose image<br> 3.13. Image is included in the request
+|Sub flow| 3.1. User press add ‘+’ on image <br>  3.12. A new intent is created, allowing user to choose image<br> 3.13. Image is included in the request|
 |Exceptions| 1. Number of title characters hits max length (30 characters).<br> 2. Number of description characters hits max length (300 characters). <br>3. The patient have no internet access |
 |Alternate Flow| E1. The textbox for title prevents the user from entering any more characters. <br>
 E2. The textbox for description prevents the user from entering any more characters. 
-<br>E3. The request is saved in a temporary file <br>   1. App prompt a message “Record will be created once internet connection is established”<br>  2. User press “ok” <br>   3. Return user to main screen<br>   4. Application wait for internet connection <br>  5. Once internet established, record and problem is added to the server <br>   6. The temporary file will be deleted from user system.| 
+<br> E3. The request is saved in a temporary file <br>   1. App prompt a message “Record will be created once internet connection is established”<br> 2. User press “ok” <br> 3. Return user to main screen <br> 4. Application wait for internet connection <br> 5. Once internet established, record and problem is added to the server <br> 6. The temporary file will be deleted from user system.| 
 
 
 |Type|Description|
@@ -243,7 +243,7 @@ E2. The textbox for description prevents the user from entering any more charact
 |Pre-condition| User logged in and viewing the history|
 |Post-condition| User views a slideshow.|
 |Trigger|The user is browsing the list of problem of the patient| 
-|Basic Flow|1. Touch and hold at the problem <br> 2. Select "Slideshows" <br> 3. Shows the first image in the problem <br> 4. User click the image <br> 5. Next Image is shown <br> 6. Repeat step 4,5 until the last image
+|Basic Flow| 1. Touch and hold at the problem <br> 2. Select "Slideshows" <br> 3. Shows the first image in the problem <br> 4. User click the image <br> 5. Next Image is shown <br> 6. Repeat step 4,5 until the last image
 <br> 7. user return the screen that a list of problem of the patient|
 
 *DISCUSS THIS WITH UI GROUP (NOT IN UI)*
@@ -281,8 +281,8 @@ E2. The textbox for description prevents the user from entering any more charact
 |Name|Patient edit contact|
 |Actors|Patient|
 |Description|As a patient can edit the contact information in my profile.|
-|Related Use Cases||
-|Trigger|| 
+|Related Use Cases|...|
+|Trigger|...| 
 |Basic Flow|1. Patient click user button on main screen <br> 2. New screen is displayed, showing the contact of patient
 <br> 3. User can edit the info by clicking on the edit text <br> 4. Patient click "save" button <br> 5. Patient contact is saved|
 
