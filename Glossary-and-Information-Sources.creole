@@ -1,17 +1,11 @@
-----
+|Terms|Definition|
+|----|-----------|
 
-User: a user is someone who uses the app to update his health condition or someone who uses the app to help those with disease
+|User| a user is someone who uses the app to update his health condition or someone who uses the app to help those with disease|
+|User Profile| contains the information of the user, and can only be edited by the user himself|
+|Patient| a user who updates and edit his health condition |
 
-----
-
-
-User Profile: contains the information of the user, and can only be edited by the user himself
-----
-
-Patient: a user who updates and edit his health condition 
-----
-
-Doctor/Care taker: a user who analyzes patients’ health condition and helps them recovery
+|Doctor/Care taker| a user who analyzes patients’ health condition and helps them recovery|
 ----
 
 Body image: the subjective picture of patient's unhealthy body parts
