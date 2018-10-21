@@ -1,3 +1,6 @@
 # User Interface Mockups and Storyboard
 User Interface Mockup and Storyboard:
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, provide storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Enter this information in your team wiki.
+
+Link to UI on Github:
+https://github.com/CMPUT301F18T12/Name-Jeff/tree/master/doc/UI
