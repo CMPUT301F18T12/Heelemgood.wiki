@@ -20,7 +20,7 @@ Body image: the subjective picture of patient's unhealthy body parts
 Health record: a compilation of pertinent facts of a patient's health condition with body image
 ----
 
-Doctor comment: a note analyzing and illustrating the patients’ case on the health record
+Doctor/care taker comment: a note analyzing and illustrating the patients’ case on the health record
 ----
 
 Map: A graphical representation of an area of land showing physical features
@@ -30,3 +30,4 @@ Health History: a list of health record that has been completed and can be edite
 
 
 ----
+User ID: The unique ID for user to log in the account or search other users 
