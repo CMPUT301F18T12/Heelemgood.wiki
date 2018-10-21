@@ -12,8 +12,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 01.01.02 |
 |Pre-condition|Patient is logged in|
 |Post-condition|Problem is created, and a record corresponding to it is created|
-|Trigger| Patient presses create record button on the home page |
-|Basic Flow| 1. Program shows a body map <br> 2. Patient selects a point on the body map <br> 3. Patient presses continue <br> 4. A new screen is shown, allowing the user to enter a record title, problem name, description, images, geo location, and a tag to specify how the problem should be classified <br> 5. Patient enter record title, problem name, description,geo location and images. <br> 6. Patient press record button <br> 7. The problem and record is saved in the server|
+|Trigger| Patient presses the create record button on the home page |
+|Basic Flow| 1. Program shows a body map <br> 2. Patient selects a point on the body map <br> 3. Patient presses continue <br> 4. A new screen is shown, allowing the user to enter a record title, problem name, description, images, and a geo location. The title is auto-filled based on the clicked body location but can be edited. <br> 5. Patient enters record title, problem name, description,geo location and images. <br> 6. Patient presses the save button <br> 7. The problem and record is saved in the server|
 |Sub flow| 3.1. User press add ‘+’ on image <br>  3.12. A new intent is created, allowing user to choose image<br> 3.13. Image is included in the request|
 |Exceptions| 1. Number of title characters hits max length (30 characters).<br> 2. Number of description characters hits max length (300 characters). <br>3. The patient have no internet access |
 |Alternate Flow| E1. The textbox for title prevents the user from entering any more characters. <br> E2. The textbox for description prevents the user from entering any more characters. <br> E3. The request is saved in a temporary file <br> 1. App prompt a message “Record will be created once internet connection is established”<br> 2. User press “ok” <br> 3. Return user to main screen <br> 4. Application wait for internet connection <br> 5. Once internet established, record and problem is added to the server <br> 6. The temporary file will be deleted from user system.| 
@@ -28,8 +28,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 01.01.01 |
 |Pre-condition|Patient is logged in|
 |Post-condition|Show a list of problems|
-|Trigger| Click on history button|
-|Basic Flow| 1. System shows a listview of their problems, which includes titles, dates, and number of records in that problem.|
+|Trigger| Click on history button in the navigation bar|
+|Basic Flow| 1. System shows a list view of their problems, which includes titles, dates, and number of records in that problem. The list is sorted by date.|
 
 |Type|Description|
 |----|-----------|
@@ -41,7 +41,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition|Patient is logged in, and patient is viewing that particular record|
 |Post-condition|Edited details for a record are stored in the system.|
 |Trigger| User clicked on the edit button after selecting a record. |
-|Basic Flow| 1. Patient selects the “modify” button. <br> 2. The record is loaded to the record creation screen, with record detail already filled<br>3. Patient edit the detail from there<br> 4. Patient click “save” button <br> 5. The old record is deleted base<br>6. This “new”/modify record is added to the database.<br>7.The application shows the edited record.|
+|Basic Flow| 1. Patient selects the “modify” button. <br> 2. The record is loaded to the record creation screen, with record details already filled<br>3. Patient edits the detail from there.<br> 4. Patient clicks the “save” button <br> 5. The old record is modified to the details entered by the patient<br>6. 7.The application shows the edited record.|
 |Exception| 1. Record does not meet all necessary requirements.|
 |Alternate Flow| E1.1 System notifies user that the requirements are not all met and does not save to database. <br> E1.2 System redirects user to edit page. |
 
