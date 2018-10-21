@@ -29,7 +29,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition|Patient is logged in|
 |Post-condition|Show a list of problems|
 |Trigger| Click on history button in the navigation bar|
-|Basic Flow| 1. System shows a list view of their problems, which includes titles, dates, and number of records in that problem. The list is sorted by date.|
+|Basic Flow| 1. System shows a list view of their problems, which includes titles, dates, and number of records in that problem. The list is sorted by the most recent date of a record for a problem in descending order.|
 
 |Type|Description|
 |----|-----------|
@@ -41,9 +41,9 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition|Patient is logged in, and patient is viewing that particular record|
 |Post-condition|Edited details for a record are stored in the system.|
 |Trigger| User clicked on the edit button after selecting a record. |
-|Basic Flow| 1. Patient selects the “modify” button. <br> 2. The record is loaded to the record creation screen, with record details already filled<br>3. Patient edits the detail from there.<br> 4. Patient clicks the “save” button <br> 5. The old record is modified to the details entered by the patient<br>6. 7.The application shows the edited record.|
+|Basic Flow| 1. Patient selects the “modify” button. <br> 2. The record is loaded to the record creation screen, with record details already filled<br>3. Patient edits the detail from there.<br> 4. Patient clicks the “save” button <br> 5. The old record is modified to the details entered by the patient<br>6. <br>7.The application shows the edited record.|
 |Exception| 1. Record does not meet all necessary requirements.|
-|Alternate Flow| E1.1 System notifies user that the requirements are not all met and does not save to database. <br> E1.2 System redirects user to edit page. |
+|Alternate Flow| E1.1 System notifies user that the requirements are not all met and does not save to database. <br> E1.2 System redirects user to edit page, so the page does not change. |
 
 
 |Type|Description|
