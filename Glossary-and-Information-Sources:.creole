@@ -1,5 +1,9 @@
 User: a user is someone who uses the app to update his health condition or someone who uses the app to help those with disease
 
+
+----
+
+
 User Profile: contains the information of the user, and can only be edited by the user himself
 
 Patient: a user who updates and edit his health condition 
@@ -15,3 +19,8 @@ Doctor comment: a note analyzing and illustrating the patients’ case on the he
 Map: A graphical representation of an area of land showing physical features
 
 Health History: a list of health record that has been completed and can be edited, viewed, and analyzed
+
+
+----
+
+* ////////////
