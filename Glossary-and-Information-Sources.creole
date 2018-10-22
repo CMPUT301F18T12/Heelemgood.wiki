@@ -13,11 +13,11 @@
 
 Citation 
 
-• Dictionary: from https://en.oxforddictionaries.com/ By 2018 Oxford University Press. Last accessed on Oct 21, 2018 
+* Dictionary: from https://en.oxforddictionaries.com/ By 2018 Oxford University Press. Last accessed on Oct 21, 2018 
 
-• UI app we used: Balsamiq from https://balsamiq.com/ 
+* UI app we used: Balsamiq from https://balsamiq.com/ 
 
-• Body image: from https://www.peaksportsandspinept.com/our-body-map by Peak Sports and Spine Therapy. Last accessed on Oct 21, 2018
+* Body image: from https://www.peaksportsandspinept.com/our-body-map by Peak Sports and Spine Therapy. Last accessed on Oct 21, 2018
 
 * Example Wiki and Format from https://github.com/CMPUT301W18T17. Last accessed on Oct 21, 2018
 
