@@ -18,7 +18,10 @@
 ----
 |User ID| The unique ID for user to log in the account or search other users| 
 
-Citation <br>
-• Dictionary: from https://en.oxforddictionaries.com/ By 2018 Oxford University Press. Last accessed on Oct 21, 2018 <br>
-• UI app we used: Balsamiq from https://balsamiq.com/ <br>
+Citation 
+
+• Dictionary: from https://en.oxforddictionaries.com/ By 2018 Oxford University Press. Last accessed on Oct 21, 2018 
+
+• UI app we used: Balsamiq from https://balsamiq.com/ 
+
 • Body image: from https://www.peaksportsandspinept.com/our-body-map by Peak Sports and Spine Therapy. Last accessed on Oct 21, 2018
