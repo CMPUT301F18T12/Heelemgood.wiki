@@ -1,21 +1,13 @@
 |Terms| Definition|
-|-----|-----------|
-
 |User| A user is someone who uses the app to update his health condition or someone who uses the app to help those with disease, they can either login as a patient or a caretaker|
 |User Profile| Contains the information of the user, and can only be edited by the user himself|
 |Patient| A user who updates and edit his health condition |
 |Doctor/Care taker| A user who analyzes patients’ health condition and helps them recovery|
-----
 |Body image| The subjective picture of the patient's afflicted body part, taken by the patient for documentation and analysis by care taker|
-----
 |Health record| A compilation of pertinent facts of a patient's health condition with body image|
-----
 |Doctor/care taker comment| A note analyzing and illustrating the patients’ case on the health record|
-----
 |Map| A graphical representation of an area of land showing physical features|
-----
 |Health History| A list of health record that has been completed and can be edited, viewed, and analyzed|
-----
 |User ID| The unique ID for user to log in the account or search other users| 
 
 Citation 
