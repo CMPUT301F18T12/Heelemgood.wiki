@@ -1,4 +1,6 @@
-* Done by William, Joey, and Yuezhou<br><br>
+* Done by William, Joey 
+* Edited and revised by William, Joey, Jack, Tianqi, and Yuezhou<br><br>
+
 Requirements Specification:
 Describe, using detailed textual use cases, the tasks for using the application. For easier reference (such as in planning), number the use cases. This information will likely evolve and should be maintained up-to-date in your team wiki throughout the project.
 
