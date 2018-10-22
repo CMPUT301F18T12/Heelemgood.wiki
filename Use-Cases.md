@@ -17,7 +17,10 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Exceptions| 1. Number of title characters hits max length (30 characters, US 01.01.02).<br> 2. Number of description characters hits max length (300 characters, US 01.01.03). <br>3. The patient has no internet access<br>4. User press “+” on image, but this record already have 10 image.<br>5.See 01.06.01 |
 |Alternate Flow| E1. The textbox for title prevents the user from entering any more characters. <br> E2. The textbox for description prevents the user from entering any more characters. <br>E3. The request is saved in a temporary file <br>   1. App prompt a message “Record will be created once internet connection is established”<br>  2. User press “ok” <br>   3. Return user to main screen<br>   4. Application wait for internet connection <br>  5. Once internet established, record and problem is added to the server <br>   6. The temporary file will be deleted from user system.<br>E4. The corresponding subflow 3.1  wont execute| 
 
-***US 01.01.02 is included as an exceptional flow of US 01.01.01
+|Type|Description|
+|----|-----------|
+|ID| 01.01.02|
+|Refer to exceptional flow of 01.01.01|
 
 |Type|Description|
 |----|-----------|
@@ -478,7 +481,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 
 
-Note:
+Note: <br>
 US 01.01.02 is included as an exceptional flow of US 01.01.01 <br>
 US 02.02.01 is removed because it is identical to 01.05.01 <br>
 US 02.03.01 is included in 01.01.01 <br>
