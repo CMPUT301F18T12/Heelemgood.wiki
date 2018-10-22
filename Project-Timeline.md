@@ -3,3 +3,6 @@ Plan the major use cases and user stories that need to be done for project part 
 
 Link to Google Docs Sheet of the Timeline:
 https://docs.google.com/spreadsheets/d/1iXLRC9Rz31G_i4c4y6cIBf1DGgGaPeA6gxdGPnwjjns/edit#gid=1709744959
+
+Link to PDF on Git:
+https://github.com/CMPUT301F18T12/Name-Jeff/blob/master/doc/Project%20timeline.pdf
