@@ -4,3 +4,5 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 Link to UI on Github:
 https://github.com/CMPUT301F18T12/Name-Jeff/tree/master/doc/UI
+
+Note: bmpr file for editing on Balsamiq, PDF for viewing.
