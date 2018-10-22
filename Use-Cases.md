@@ -13,8 +13,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Post-condition|Problem is created, and a record corresponding to it is created|
 |Trigger| Patient press create record button on the main screen |
 |Basic Flow| 1. Program show an body image (front,back) <br> 2. Patient select a point on body location <br> 3. Patient press continue <br> 4. A new screen is shown, allowing user to enter record title, problem name, description, and images, geolocation <br> 5. Patient enters record title, problem name, description,geo location and images. <br> 6. Patient press the record button <br> 7. The problem and record is saved in the server|
-|Sub flow|3.1. User press add ‘+’ on image <br>  3.12. A new activity is created (some image picker), allowing user to choose image from directory<br> 3.13 User choose an image<br> 3.14 The system return to the creation screen<br> 3.13. Image is included in the request<br>
-3.2. User presses "set location" button <br> 3.21. System opens PlacePicker, and patient chooses a location <br> 3.22 System returns to application <br> 3.23. Geo-location is included in the request.|
+|Sub flow|3.1. User press add ‘+’ on image <br>  3.12. A new activity is created (some image picker), allowing user to choose image from directory<br> 3.13 User choose an image<br> 3.14 The system return to the creation screen<br> 3.13. Image is included in the request<br> 3.2. User presses "set location" button <br> 3.21. System opens PlacePicker, and patient chooses a location <br> 3.22 System returns to application <br> 3.23. Geo-location is included in the request.|
 |Exceptions| 1. Number of title characters hits max length (30 characters, US 01.01.02).<br> 2. Number of description characters hits max length (300 characters, US 01.01.03). <br>3. The patient has no internet access<br>4. User press “+” on image, but this record already have 10 image.<br>5.See 01.06.01 |
 |Alternate Flow| E1. The textbox for title prevents the user from entering any more characters. <br>
 E2. The textbox for description prevents the user from entering any more characters. 
@@ -194,11 +193,10 @@ E2. The textbox for description prevents the user from entering any more charact
 |Trigger|| 
 |Basic Flow|1.User click on a problem<br>2. Move the slider to enable "Slideshows"<br> 3. Shows the first image in the problem , and show a list/bar of all the images below<br> 4. User click an image from the list/bar <br> 5. That Image is shown <br> 6. user return the screen that a list of problem of the patient|
 
+|Type|Description|
+|----|-----------|
 |ID|03.01.01 |
 |Refer to the process of creating a profile from 01.10.01|
-
-|ID|03.01.01 |
-|Refer to the exception of creating a profile from 01.10.01|
 
 |Type|Description|
 |----|-----------|
@@ -262,8 +260,7 @@ E2. The textbox for description prevents the user from entering any more charact
 |Pre-condition| User is logged in and in the search page(04.01.01)|
 |Post-condition| System show record of the selected body part in the record.|
 |Trigger| User clicks on add body part button.| 
-|Basic Flow|1.User clicked on the "body" option next to the search bar <br> 2.Keyword properties include body location<br>3.User enter some body location keyword(Ex.arm) in search<br> 4.
- User press search <br> 5. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
+|Basic Flow|1.User clicked on the "body" option next to the search bar <br> 2.Keyword properties include body location<br>3.User enter some body location keyword(Ex.arm) in search<br> 4. User press search <br> 5. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
 
 
 
@@ -277,7 +274,7 @@ E2. The textbox for description prevents the user from entering any more charact
 |Related Use Cases| 01.08.01, 04.04.01|
 |Pre-condition| User is logged in and on the user page.|
 |Post-condition| User log out.|
-|Trigger||| 
+|Trigger|Log out button clicked.| 
 |Basic Flow|1. User clicks on the log out button. <br> 2. System logs the user out and redirects to the sign-in page.|
 
 
@@ -395,27 +392,26 @@ E2. The textbox for description prevents the user from entering any more charact
 |Sub Flow| |
 |Alternative/Exceptional Flow| No connectivity: refer to 01.01.01. Image File too large: refer to 01.06.01. Adding more than 10 photographs: user will no longer be allowed to add photos.|
 
+|Type|Description|
+|----|-----------|
 |ID|09.01.02 |
 |Refer to the alternate flow of 09.01.01, check “Adding more than 10 photographs” |
 
+|Type|Description|
+|----|-----------|
 |ID|09.02.01 |
 |Refer to flow of 07.01.03|
 
+|Type|Description|
+|----|-----------|
 |ID|09.03.01 |
 |Refer to alternate flow of 01.06.01|
 
-******Duplicate of 02.03.01, will be removed later
+
 | Type|Description|
 |------|---------------| 
 |ID| 10.01.01 |
-|Name| AddGeoLocation|
-|Actors| Patient||
-|Description| When creating or editing a record, the patient can specify a location that the problem happened. |
-|Related Use Cases| 02.03.01., 01.05.01|
-|Pre-condition|Patient is logged in and creating or editing a record.|
-|Post-condition| Geolocation is added to the record|
-|Trigger| |
-|Basic Flow| 1. System redirects to a map. <br> 2. User selects location on the map. <br> 3. User clicks confirm. <br> 4. System stores the location in the database. <br> 5. System redirects user to the previous page. |
+|Refer to basic flow of 01.01.01|
 
 | Type|Description|
 |------|---------------| 
@@ -426,7 +422,7 @@ E2. The textbox for description prevents the user from entering any more charact
 |Related Use Cases| 10.01.01, 02.03.01, 01.05.01 | 
 |Pre-condition| Patient is logged in and viewing a record|
 |Post-condition| Geolocation has been added to an edited record|
-|Trigger| |
+|Trigger| Viewing a record's details.|
 |Basic Flow| 1. User press “Geolocation information” <br> 2.System get the geolocation for the record.<br> 3. System display a map with a point indicating the record geo-location. <br> 4.User press return button in the android/tablet<br>4. Back to viewing the record. |
 
 | Type|Description|
@@ -455,13 +451,18 @@ E2. The textbox for description prevents the user from entering any more charact
 |Sub Flow| |
 |Alternative/Exceptional Flow|1. Refer to 01.06.01|
 
-
+|Type|Description|
+|----|-----------|
 |ID|11.02.01 |
 |Refer to the process of creating a problem from 01.01.01|
 
+|Type|Description|
+|----|-----------|
 |ID|11.03.01 |
 |Refer to the process of creating a problem from 01.01.01|
 
+|Type|Description|
+|----|-----------|
 |ID|11.04.01 |
 |Refer to the process of creating a problem from 01.01.01|
 
@@ -480,17 +481,18 @@ E2. The textbox for description prevents the user from entering any more charact
 
 
 Note:
-US 01.01.02 is included as an exceptional flow of US 01.01.01
-US 02.02.01 is removed because it is identical to 01.05.01
-US 02.03.01 is included in 01.01.01
-US 02.04.01 is removed because it is included in 01.01.01
-US 02.05.01 is included in 01.01.01
+US 01.01.02 is included as an exceptional flow of US 01.01.01 <br>
+US 02.02.01 is removed because it is identical to 01.05.01 <br>
+US 02.03.01 is included in 01.01.01 <br>
+US 02.04.01 is removed because it is included in 01.01.01 <br>
+US 02.05.01 is included in 01.01.01 <br>
+US 10.01.01 is removed because it is included in 01.01.01 <br>
 
-US 03.01.01 is removed because it is a exception of 01.10.01
-US 03.01.02, 03.01.03 is removed because it is body flow of 01.10.01
-US 09.01.02 is included as an alternative flow  of 09.01.01
-US 09.03.01 is included as alternative flow of   01.06.01
-US 08.01.01 is included as an exception,alternative flow of 01.01.01
-US 07.01.03 is same as US 02.07.01
-US 10.01.01 is same as 02.03.01
+US 03.01.01 is removed because it is a exception of 01.10.01 <br>
+US 03.01.02, 03.01.03 is removed because it is body flow of 01.10.01 <br>
+US 09.01.02 is included as an alternative flow  of 09.01.01 <br>
+US 09.03.01 is included as alternative flow of   01.06.01 <br>
+US 08.01.01 is included as an exception,alternative flow of 01.01.01 <br>
+US 07.01.03 is same as US 02.07.01 <br>
+US 10.01.01 is same as 02.03.01 <br>
 E1 indicate exceptional flow for exception 1, etc
