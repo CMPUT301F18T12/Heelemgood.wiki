@@ -5,7 +5,8 @@
 |Patient| A user who updates and edit his health condition |
 |Doctor/Care taker| A user who analyzes patients’ health condition and helps them recovery|
 |Body image| The subjective picture of the patient's afflicted body part, taken by the patient for documentation and analysis by care taker|
-|Health record| A compilation of pertinent facts of a patient's health condition with body image|
+|Problem| The illness[es] or affliction[s] for a user, can be a one-time occurrence or span a long period of time. Each problem is associated with one or more records|
+|Health record| A compilation of pertinent facts of a patient's health condition with body image, can be related to a problem, allowing the user to link records together and keep track of the progression of the problem|
 |Doctor/care taker comment| A note analyzing and illustrating the patients’ case on the health record|
 |Map| A graphical representation of an area of land showing physical features|
 |Health History| A list of health record that has been completed and can be edited, viewed, and analyzed|
