@@ -13,6 +13,7 @@ Welcome to the Name-Jeff wiki!
 * Cijie and Tianqi - UI design
 * Joey and William - User Cases
 * Yuezhou and Ricky - Project Timeline
+* Ricky - Glossary and Information Sources
 
 
 ### Project Part 2
