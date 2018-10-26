@@ -5,7 +5,7 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 Link to UI on Github:
 https://github.com/CMPUT301F18T12/Name-Jeff/tree/master/doc/UI
 
-Note: bmpr file for editing on Balsamiq, PDF for viewing.
+Note: bmpr file for editing on Balsamiq, PDF and PNG for viewing.
 
 ## Patient UI
 ![](https://github.com/CMPUT301F18T12/Name-Jeff/blob/master/doc/UI/UI_MockUp_png/UI_MockUp-patient_UI.png)
