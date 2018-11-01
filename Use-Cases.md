@@ -33,7 +33,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| |
 |Pre-condition|Patient is logged in|
 |Post-condition|Show a list of problems|
-|Trigger| Click on history button|
+|Trigger| Select history button|
 |Basic Flow| 1. System shows a listview of their problems, which includes titles, dates, and number of records in that problem.|
 
 |Type|Description|
@@ -45,7 +45,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 02.01.01, 01.01.01,04.01.01,08.01.01|
 |Pre-condition|Patient is logged in, and patient is viewing a list of records|
 |Post-condition|Edited details for a record are stored in the system.|
-|Basic Flow| 1.Patient click on the problem<br>2. Patient selects the “modify” button. <br> 3. The record is loaded to the record creation screen, with record detail already filled<br>4. Patient edit the detail from there<br> 5. Patient click “save” button <br> 6. The old record is deleted from database<br>7. This “new”/modify record is added to the database.<br>8.The application shows the edited record.|
+|Basic Flow| 1.Patient Select the problem<br>2. Patient selects the “modify” button. <br> 3. The record is loaded to the record creation screen, with record detail already filled<br>4. Patient edit the detail from there<br> 5. Patient Select “save” button <br> 6. The old record is deleted from database<br>7. This “new”/modify record is added to the database.<br>8.The application shows the edited record.|
 |Exception| 1. Record does not have any details in it (photo/comments)<br>2. For offline use, see 08.01.01.|
 |Alternate Flow|E1. Step 6 in basic flow won't execute until details is added.|
 
@@ -109,8 +109,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 1.08.01|
 |Pre-condition| User at login page |
 |Post-condition| Account is added to the database.|
-|Trigger| User clicks on “create account” button. |
-|Basic Flow| 1.User enters their username into the correct text box. <br> 2. User enters their full name into the correct text box. <br> 3. User enters their email into the correct text box. <br> 4. The user enters their phone number into the correct text box. <br> 5. The user enters their password into the correct text box. <br> The user selects whether they are a patient or care provider. <br> 6. The user clicks on the create button. <br> 7. System notifies user that the account was created successfully. <br> 8. System adds the account to the database. <br> 9. System redirects to the sign-in page. |
+|Trigger| User Selects on “create account” button. |
+|Basic Flow| 1.User enters their username into the correct text box. <br> 2. User enters their full name into the correct text box. <br> 3. User enters their email into the correct text box. <br> 4. The user enters their phone number into the correct text box. <br> 5. The user enters their password into the correct text box. <br> The user selects whether they are a patient or care provider. <br> 6. The user Selects on the create button. <br> 7. System notifies user that the account was created successfully. <br> 8. System adds the account to the database. <br> 9. System redirects to the sign-in page. |
 |Exceptions| 1. One of the 5 requirements (username, full name, email, phone number, password) are not provided. <br> 2. Account creation fails due to the account already existing. <br> 3. Account creation fails due to not meeting password requirements (at least 8 characters long, at least 1 small letter, 1 capital letter, and 1 symbol). <br> 4. Account creation fails due to not reaching username requirements (not at least 8 characters long).<br>5.. Account creation fails due to username is not unique|
 |Alternate Flow| E1.1 System notifies user that the requirements for account creation were not all entered. <br> E1.2 System redirects user to create account page. <br><br> E2.1 System notifies user that the account already exists. <br> E2.2 System redirects user to create account page. <br><br> E3.1 System notifies user that the requirements for the password were not met. <br> E3.2 System redirects user to create account page. <br><br> E4.1 System notifies user that the requirements for the username were not met. <br> E4.2 System redirects user to create account page.<br>E5. 1.System notify user username already exist <br> 2.Remain on the same page |
 
@@ -123,8 +123,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 01.02.01, 07.01.02|
 |Pre-condition|User is logged in and user is currently browsing their list of problems|
 |Post-condition|Display a list of records for a user’s problem|
-|Trigger|User clicks on the problem in 01.02.01 or 07.01.02| 
-|Basic Flow| 1. User click “view” on a problem <br>2.System display a listview of record for the problem, and it include title,description,photo,etc of the record |
+|Trigger|User Selects on the problem in 01.02.01 or 07.01.02| 
+|Basic Flow| 1. User Select “view” on a problem <br>2.System display a listview of record for the problem, and it include title,description,photo,etc of the record |
 
 |Type|Description|
 |----|-----------|
@@ -189,12 +189,12 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID| 02.10.01 |
 |Name|Animate problem|
 |Actors|Patient, Care provider|
-|Description|A slideshow mode whereby photo records of a problem can be browsed by clicking.|
+|Description|A slideshow mode whereby photo records of a problem can be browsed by Selecting.|
 |Related Use Cases| 01.02.01|
 |Pre-condition| User logged in and viewing a list of problem|
 |Post-condition| User views a slideshow.|
 |Trigger|| 
-|Basic Flow|1.User click on a problem<br>2. Move the slider to enable "Slideshows"<br> 3. Shows the first image in the problem , and show a list/bar of all the images below<br> 4. User click an image from the list/bar <br> 5. That Image is shown <br> 6. user return the screen that a list of problem of the patient|
+|Basic Flow|1.User Select a problem<br>2. Move the slider to enable "Slideshows"<br> 3. Shows the first image in the problem , and show a list/bar of all the images below<br> 4. User Select an image from the list/bar <br> 5. That Image is shown <br> 6. user return the screen that a list of problem of the patient|
 
 |Type|Description|
 |----|-----------|
@@ -206,13 +206,13 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID|03.02.01 |
 |Name|Edit contact|
 |Actors|User|
-|Description|The user can click on the user button in the bottom right corner of the screen to view and edit contact information. |
+|Description|The user can Select the user button in the bottom right corner of the screen to view and edit contact information. |
 |Related Use Cases| 01.08.01|
 |Pre-condition| User is logged in, and on main screen|
 |Post-condition| System moves to a page that displays contact information for the currently logged in user.|
-|Trigger|click on the user button| 
+|Trigger|Select the user button| 
 |Basic Flow|1. System loads contact information page. <br> 2. System displays current contact information for the current user. <br> 3. User edits the contact info and saves it.|
-|Exception| For offline use, see 08.01.01.<br>1. Contact info is empty before user click “save”|
+|Exception| For offline use, see 08.01.01.<br>1. Contact info is empty before user Select “save”|
 |Alternate Flow|E1. Step 3 in basic flow is not executed, until the contact info is filled|
 
 
@@ -225,8 +225,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 03.02.01, 06.01.01|
 |Pre-condition| User logged in, and see a username and avatar.|
 |Post-condition| It opens the contact information page of the target user|
-|Trigger|click the target user’s avatar| 
-|Basic Flow|1.User click on a profile picture of “user A”<br> 2. A new activity is created, showing the contact info for “user A”|
+|Trigger|Select the target user’s avatar| 
+|Basic Flow|1.User Select a profile picture of “user A”<br> 2. A new activity is created, showing the contact info for “user A”|
 
 |Type|Description|
 |----|-----------|
@@ -238,7 +238,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition| User is logged in’.|
 |Post-condition| System displays all records with the search term|
 |Trigger| Press search in the bottom bar.| 
-|Basic Flow|1. System display a list of problem/record filter by search menu (default to be no filter)<br>User enter the details, and keyword (of the problem, record title, description, etc)<br> 2. User clicks the search button <br> 3. System displays a list of problem that contain the keywords or problem that have record contain the keywords|
+|Basic Flow|1. System display a list of problem/record filter by search menu (default to be no filter)<br>User enter the details, and keyword (of the problem, record title, description, etc)<br> 2. User Selects the search button <br> 3. System displays a list of problem that contain the keywords or problem that have record contain the keywords|
 
 
 |Type|Description|
@@ -251,7 +251,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition| User is logged in and in the search page(04.01.01)”.|
 |Post-condition| System displays all records with the search location  of “user a”.|
 |Trigger| Location entered into the search bar.| 
-|Basic Flow|1. User click on the "map" option next to search bar<br>2.Keyword properties include geolocation<br>3.User enter some geolocation keyword(Ex. University) in search<br> 4. User click search button <br> 5. Display a list of problem that contain the keywords or problem that have record contain the keywords, and they have to be near 1km of the location|
+|Basic Flow|1. User Select the "map" option next to search bar<br>2.Keyword properties include geolocation<br>3.User enter some geolocation keyword(Ex. University) in search<br> 4. User Select search button <br> 5. Display a list of problem that contain the keywords or problem that have record contain the keywords, and they have to be near 1km of the location|
 
 |Type|Description|
 |----|-----------|
@@ -262,8 +262,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases|04.02.01,04.01.01|
 |Pre-condition| User is logged in and in the search page(04.01.01)|
 |Post-condition| System show record of the selected body part in the record.|
-|Trigger| User clicks on add body part button.| 
-|Basic Flow|1.User clicked on the "body" option next to the search bar <br> 2.Keyword properties include body location<br>3.User enter some body location keyword(Ex.arm) in search<br> 4. User press search <br> 5. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
+|Trigger| User Selects on add body part button.| 
+|Basic Flow|1.User Selected on the "body" option next to the search bar <br> 2.Keyword properties include body location<br>3.User enter some body location keyword(Ex.arm) in search<br> 4. User press search <br> 5. Display a list of problem that fit the other requirement in the search, and they have to indicate this body location|
 
 
 
@@ -273,12 +273,12 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID|04.04.02  |
 |Name|Log out|
 |Actors|User|
-|Description|The user can click on the log out button to log out. |
+|Description|The user can Select the log out button to log out. |
 |Related Use Cases| 01.08.01, 04.04.01|
 |Pre-condition| User is logged in and on the user page.|
 |Post-condition| User log out.|
-|Trigger|Log out button clicked.| 
-|Basic Flow|1. User clicks on the log out button. <br> 2. System logs the user out and redirects to the sign-in page.|
+|Trigger|Log out button Selected.| 
+|Basic Flow|1. User Selects on the log out button. <br> 2. System logs the user out and redirects to the sign-in page.|
 
 
 |Type|Description|
@@ -286,11 +286,11 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID| 04.05.01 |
 |Name| Home page.|
 |Actors| User|
-|Description| Clicking on the home button redirects the user to the page with the short version of the history list and the create record button. |
+|Description| Selecting on the home button redirects the user to the page with the short version of the history list and the create record button. |
 |Related Use Cases| 02.01.01|
 |Pre-condition| User is logged in.|
 |Post-condition| System loads the first page shown upon logging in.|
-|Trigger| Home button clicked | 
+|Trigger| Home button Selected | 
 |Basic Flow| 1. System redirects to the first page shown after signing in.|
 
 
@@ -299,11 +299,11 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID| 04.06.01 |
 |Name| History Button|
 |Actors| User|
-|Description| Clicking on the history button loads a page where the patient’s entire history can be viewed, searched, and edited. |
+|Description| Selecting on the history button loads a page where the patient’s entire history can be viewed, searched, and edited. |
 |Related Use Cases| 02.01.01|
 |Pre-condition| User is logged in.|
 |Post-condition| System loads the history page.|
-|Trigger| History button clicked.| 
+|Trigger| History button Selected.| 
 |Basic Flow| 1. System redirects to a more complicated history page.|
 
 |Type|Description|
@@ -316,7 +316,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Pre-condition| Care provider is signed in.|
 |Post-condition| Care provider can see a list of their patients.|
 |Trigger| View my patients button.| 
-|Basic Flow|1. Care provider clicks view my patients button. <br> 2. System redirects to a page that shows a list of all the care provider’s patients. |
+|Basic Flow|1. Care provider Selects view my patients button. <br> 2. System redirects to a page that shows a list of all the care provider’s patients. |
 
 |Type|Description|
 |----|-----------|
@@ -327,8 +327,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 07.01.01 |
 |Pre-condition| Care provider is signed in. The patient has accepted the care provider’s request|
 |Post-condition| Care provider can see a list of all patients.|
-|Trigger| User clicks on the view all patients button.|
-|Basic Flow| 1. Care provider clicks on view all patients button. <br> 2. System loads a page that lists all possible patients.|
+|Trigger| User Selects on the view all patients button.|
+|Basic Flow| 1. Care provider Selects on view all patients button. <br> 2. System loads a page that lists all possible patients.|
 
 
 |Type|Description|
@@ -338,10 +338,10 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors|Care provider|
 |Description|Care provider can add patients that they are assigned to.|
 |Related Use Cases|06.01.01, 06.02.01 |
-|Trigger| Clicking on a patient’s name in the all patients list and requesting to add them.| 
+|Trigger| Selecting on a patient’s name in the all patients list and requesting to add them.| 
 |Pre-condition| User is signed in and browsing a list of all patients.|
 |Post-condition| A request will be sent to the selected patient.|
-|Basic Flow|1.Care provider click on a patient<br>2. System display the contact info of the patient, a text field, and a button<br>3. Care provider enter the request message in the text field<br>4. Care provider press “send request”, and may add in an additional comment<br>5.Return to the previous screen<br>6.A request is sent to the patient<br>7.Patient press the request button in the main menu<br>8.System display a list of care provider that submit an request<br>9.Patient click on a care provider<br>10.Display the contact info and request message from the doctor<br>11.user can press accept/reject<br>12. If patient press accept, the patient is assigned to the care provider. Else, ignore. |
+|Basic Flow|1.Care provider Select a patient<br>2. System display the contact info of the patient, a text field, and a button<br>3. Care provider enter the request message in the text field<br>4. Care provider press “send request”, and may add in an additional comment<br>5.Return to the previous screen<br>6.A request is sent to the patient<br>7.Patient press the request button in the main menu<br>8.System display a list of care provider that submit an request<br>9.Patient Select a care provider<br>10.Display the contact info and request message from the doctor<br>11.user can press accept/reject<br>12. If patient press accept, the patient is assigned to the care provider. Else, ignore. |
 
 |Type|Description|
 |----|-----------|
@@ -350,7 +350,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors|Care provider|
 |Description|Care provider can view assigned patients problem.|
 |Related Use Cases|06.01.01, 01.01.01, 07.01.01|
-|Trigger|Clicking on patients name in the list.| 
+|Trigger|Selecting on patients name in the list.| 
 |Pre-condition| Care provider is logged in and has assigned patients.|
 |Post-condition| Care provider can view all problems for a selected patient.|
 |Basic Flow|1. Care provider selects the patient they wish to view from a list. <br> 2. System loads a page that lists all of the selected patient’s problems. |
@@ -366,8 +366,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Related Use Cases| 07.01.02, 07.01.01 |
 |Pre-condition| Care provider is logged in and viewing a problem for their patient.|
 |Post-condition| Comment added to a patient’s problem.|
-|Trigger| Clicking on the add comment button. | 
-|Basic Flow| 1. Care provider clicks on add comment button. <br> 2. System loads a page with a textbox and save button. <br> 3. Care provider enters the desired comment text and clicks save. <br> 4. System saves the comment to the patient’s problem and redirects to previous page.|
+|Trigger| Selecting on the add comment button. | 
+|Basic Flow| 1. Care provider Selects on add comment button. <br> 2. System loads a page with a textbox and save button. <br> 3. Care provider enters the desired comment text and Selects save. <br> 4. System saves the comment to the patient’s problem and redirects to previous page.|
 
 *************************
 |Type|Description|
@@ -378,7 +378,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Description| Patient can add or edit problems and records while off the network, and have these changes synchronized once patient regain connectivity.|
 |Related Use Cases|01.01.01, 01.03.01|
 |Pre-condition|The patient is offline, and is logged in| 
-|Basic Flow|1. Patient add/edit problem, and click “submit/save”<br> 2. Program prompt a message telling user the changes will be added later. (Ex. "This record will be added once connected to server") <br> 3. Return patient to the previous screen <br> 4.System save the request in a temporary file <br> 5. Wait for reconnection <br> 6. Send the request to the server <br> 7. Record create/modified in the server<br>8.The temporary file is removed from the system|
+|Basic Flow|1. Patient add/edit problem, and Select “submit/save”<br> 2. Program prompt a message telling user the changes will be added later. (Ex. "This record will be added once connected to server") <br> 3. Return patient to the previous screen <br> 4.System save the request in a temporary file <br> 5. Wait for reconnection <br> 6. Send the request to the server <br> 7. Record create/modified in the server<br>8.The temporary file is removed from the system|
 
 
 |Type|Description|
@@ -447,7 +447,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Actors|Patient|
 |Description|Patient can attach one or more photographs as further viewable details to their record.|
 |Related Use Cases|01.01.01, 01.05.01, 02.06.01, 02.09.01, 02.02.01, 01.06.01|
-|Trigger| User clicks the camera icon when creating or updating a record | 
+|Trigger| User Selects the camera icon when creating or updating a record | 
 |Pre-condition|Patient is logged in, and editing/creating a record|
 |Post-condition|Photo is attached to the record|
 |Basic Flow|1. Choose attach photo option <br> 3. A new intent is created, letting patient choose a file, or take a picture<br> 4. User chooses either option <br> 5. The image is added to the record<br> 6. User return to the original screen|
@@ -499,3 +499,4 @@ US 08.01.01 is included as an exception,alternative flow of 01.01.01 <br>
 US 07.01.03 is same as US 02.07.01 <br>
 US 10.01.01 is same as 02.03.01 <br>
 E1 indicate exceptional flow for exception 1, etc
+
