@@ -7,6 +7,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.01.01 |
+|Related User Stories| US 01.01.01, US 01.01.02, US 01.01.03, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01, US 02.09.01, US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 10.01.01, US 10.02.01, US 10.03.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01|
 |Name| Record a problem |
 |Actors| Patient |
 |Description| Patient record their problems, each denoted with a title, date started, and a brief description.|
