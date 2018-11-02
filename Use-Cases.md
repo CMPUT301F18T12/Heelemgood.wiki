@@ -28,6 +28,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.02.01 |
+|Related User Stories| US 01.02.01 |
 |Name| See a list of problems |
 |Actors| Patient |
 |Description|Patients can see a list of their problems, with their titles, dates, and number of records.|
@@ -40,6 +41,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.03.01 |
+|Related User Stories| US 01.03.01 |
 |Name| Patient edit details of their problem |
 |Actors| Patient |
 |Description|Patient can edit the details for any one of their problems.|
@@ -54,6 +56,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.04.01 |
+|Related User Stories| US 01.04.01 | 
 |Name| Patient can delete their problems |
 |Actors| Patient |
 |Description|Patient can delete a problem of theirs.|
@@ -66,6 +69,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.05.01 |
+|Related User Stories| US 01.05.01, US 02.02.01 |
 |Name| Add records to problem |
 |Actors| Patient |
 |Description|Patient can add records to one of their problems.|
@@ -79,6 +83,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.06.01 |
+|Related User Stories| US 01.05.01, US 02.06.01|
 |Name| Add picture to record|
 |Actors| Patient|
 |Description|Patient can add an existing picture to one of their problems.|
@@ -92,6 +97,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.08.01 |
+|Related User Stories| US 03.01.01|
 |Actors| User| 
 |Description|The user can enter their username and password and enter the system.|
 |Related Use Cases| None|
@@ -104,6 +110,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 01.10.01 |
+|Related User Stories| US 03.01.01, US 03.01.02|
 |Name| Create account|
 |Actors| User| 
 |Description| User enters their info and creates an account.|
@@ -118,6 +125,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 02.01.01 |
+|Related User Stories| US 02.01.01|
 |Name| See a list of record for a problem |
 |Actors| Care provider, patient|
 |Description| A patient or care provider can view all the records for a given problem, including its title, description, photo, etc.|
@@ -155,6 +163,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 02.07.01 |
+|Related User Stories| US 02.07.01 |
 |Name|Care provider add comment record|
 |Actors| Care provider|
 |Description|Care providers can add new comment records to a problem for their patients.|
@@ -166,6 +175,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 02.08.01 |
+|Related User Stories| US 02.08.01|
 |Name|Record have timestamp|
 |Actors|Patient|
 |Description| records have a timestamp.|
@@ -179,6 +189,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 02.09.01 |
+|Related User Stories| US 02.09.01|
 |Name|Multiple photo|
 |Actors|Patient|
 |Description|As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.|
@@ -188,6 +199,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 02.10.01 |
+|Related User Stories| US 02.10.01 |
 |Name|Animate problem|
 |Actors|Patient, Care provider|
 |Description|A slideshow mode whereby photo records of a problem can be browsed by Selecting.|
@@ -205,6 +217,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|03.02.01 |
+|Related User Stories| US 03.02.01|
 |Name|Edit contact|
 |Actors|User|
 |Description|The user can Select the user button in the bottom right corner of the screen to view and edit contact information. |
@@ -220,6 +233,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|03.03.01|
+|Related User Stories| US 03.01.01, US 03.03.01|
 |Name|Display contact info corresponded to the user|
 |Actors|Patient, Care provider |
 |Description|Whenever a username is shown, be able to retrieve and see its corresponding contact information.|
@@ -232,6 +246,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 04.01.01|
+|Related User Stories| US 04.01.01|
 |Name|Search problem/record by keyword|
 |Actors|Patient, care provider|
 |Description|patient or care provider can specify a set of keywords, and search for all problems or records that contains all the keywords.|
@@ -245,6 +260,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|04.02.01|
+|Related User Stories| US 04.02.01|
 |Name|Search problem/record by geolocation|
 |Actors|Patient, Care provider|
 |Description|Patient or care provider can specify a set of keywords, and search for all problems or records that are near a particular Geo-location.|
@@ -256,7 +272,8 @@ Describe, using detailed textual use cases, the tasks for using the application.
 
 |Type|Description|
 |----|-----------|
-|ID|US 04.03.01|
+|ID| 04.03.01|
+|Related User Stories| US 04.03.01|
 |Name|Search by body-location|
 |Actors|Patient, Care-provider|
 |Description|patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.|
@@ -272,6 +289,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|04.04.02  |
+|Related User Stories| None |
 |Name|Log out|
 |Actors|User|
 |Description|The user can Select the log out button to log out. |
@@ -285,6 +303,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 04.05.01 |
+|Related User Stories| None|
 |Name| Home page.|
 |Actors| User|
 |Description| Selecting on the home button redirects the user to the page with the short version of the history list and the create record button. |
@@ -298,6 +317,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID| 04.06.01 |
+|Related User Stories| US 01.02.01, US 01.03.01, US 04.01.01, US 04.02.01, US 04.03.01 | 
 |Name| History Button|
 |Actors| User|
 |Description| Selecting on the history button loads a page where the patient’s entire history can be viewed, searched, and edited. |
@@ -310,6 +330,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|06.01.01 |
+|Related User Stories| US 06.01.01 |
 |Name|View list of assigned patients|
 |Actors|Care provider|
 |Description|Care provider can view a list of assigned patient|
@@ -322,6 +343,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|06.02.01 |
+|Related User Stories| US 06.02.01, US 07.01.01|
 |Name|View list of all patients|
 |Actors|Care provider|
 |Description| Care provider can view a list of all patients|
@@ -335,6 +357,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|07.01.01 |
+|Related User Stories| US 07.01.01|
 |Name|Assign patients|
 |Actors|Care provider|
 |Description|Care provider can add patients that they are assigned to.|
@@ -347,6 +370,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|07.01.02 |
+|Related User Stories| US 07.01.02|
 |Name|View patients problem|
 |Actors|Care provider|
 |Description|Care provider can view assigned patients problem.|
@@ -361,6 +385,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|07.01.03 |
+|Related User Stories| US 07.01.03|
 |Name|Comment on patient's problem|
 |Actors|Care provider|
 |Description|Care provider can add comment records to their patient' problem.|
@@ -374,6 +399,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|08.01.01 |
+|Related User Stories| US 08.01.01|
 |Name|Add/edit while offline|
 |Actors|Patient|
 |Description| Patient can add or edit problems and records while off the network, and have these changes synchronized once patient regain connectivity.|
@@ -385,6 +411,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|09.01.01 |
+|Related User Stories| US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01|
 |Name|Attach photograph to an existed record|
 |Actors|Patient|
 |Description|Patient can attach one or more photographs as further viewable details to a record of their.|
@@ -444,6 +471,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|11.01.01 |
+|Related User Stories| US 01.01.01, US 01.05.01, US 02.06.01, US 02.09.01, US 02.02.01, US 01.06.01|
 |Name|Attach photograph to an existed record|
 |Actors|Patient|
 |Description|Patient can attach one or more photographs as further viewable details to their record.|
@@ -473,6 +501,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Type|Description|
 |----|-----------|
 |ID|12.01.01 |
+|Related User Stories| None|
 |Name|Encrypt password|
 |Actors|User|
 |Description|Password is hashed
