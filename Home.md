@@ -22,3 +22,4 @@ Welcome to the Name-Jeff wiki!
 * [Release Planning](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/Project-Timeline)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/Glossary-and-Information-Sources)
 * [Term and Copyright Notice](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/Terms--and-Copyright-Notice)
+* [UML](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/UML)
