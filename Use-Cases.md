@@ -1,5 +1,5 @@
 * Done by William, Joey 
-* Edited and revised by William, Joey, Jack, Tianqi, and Yuezhou<br><br>
+* Edited and revised by William, Joey, Jack, Tianqi, and Yuezhou
 * Hyperlinking done by William
 
 Requirements Specification:
