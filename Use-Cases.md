@@ -263,7 +263,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger|Select the target user’s avatar| 
 |Basic Flow|1.User Select a profile picture of “user A”<br> 2. A new activity is created, showing the contact info for “user A”|
 
-#47
+# 47
 |Type|Description|
 |----|-----------|
 |ID|03.04.01|
@@ -277,7 +277,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger| | 
 |Basic Flow|1.Account is signed into.|
 
-#48
+# 48
 |Type|Description|
 |----|-----------|
 |ID|03.05.01|
@@ -291,7 +291,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger| | 
 |Basic Flow|1.Account is used on multiple devices.|
 
-#49
+# 49
 |Type|Description|
 |----|-----------|
 |ID|03.06.01|
@@ -305,7 +305,7 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger| | 
 |Basic Flow|1.Patient provides secure item (QR code) <br> 2. Care provider scans code <br> 3. System adds patient to care provider's list of patients|
 
-#50
+# 50
 |Type|Description|
 |----|-----------|
 |ID|03.07.01|
