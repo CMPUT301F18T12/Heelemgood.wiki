@@ -263,6 +263,62 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |Trigger|Select the target user’s avatar| 
 |Basic Flow|1.User Select a profile picture of “user A”<br> 2. A new activity is created, showing the contact info for “user A”|
 
+#47
+|Type|Description|
+|----|-----------|
+|ID|03.04.01|
+|Related User Stories| US 03.01.01, US 03.04.01|
+|Name|Security doesn't require password|
+|Actors|Patient, Care provider |
+|Description|Accounts do not require a password and security features are hidden from user|
+|Related Use Cases| [03.01.01](#20)|
+|Pre-condition| User has an account|
+|Post-condition| The user has a secure account with no password|
+|Trigger| | 
+|Basic Flow|1.Account is signed into.|
+
+#48
+|Type|Description|
+|----|-----------|
+|ID|03.05.01|
+|Related User Stories| US 03.01.01, US 03.05.01|
+|Name|Accounts can be used on multiple devices|
+|Actors|Patient, Care provider |
+|Description|Accounts can be accessed by multiple devices at the same time|
+|Related Use Cases| [03.01.01](#20), [03.04.01](#47)|
+|Pre-condition| User has an account|
+|Post-condition| The user is using their account on multiple devices|
+|Trigger| | 
+|Basic Flow|1.Account is used on multiple devices.|
+
+#49
+|Type|Description|
+|----|-----------|
+|ID|03.06.01|
+|Related User Stories| US 03.01.01, US 03.06.01|
+|Name|Secure way for care provider to add patient (QR code)|
+|Actors|Patient, Care provider |
+|Description|Care providers can add patients using a code system|
+|Related Use Cases||
+|Pre-condition| User has an account|
+|Post-condition| Care provider adds the patient|
+|Trigger| | 
+|Basic Flow|1.Patient provides secure item (QR code) <br> 2. Care provider scans code <br> 3. System adds patient to care provider's list of patients|
+
+#50
+|Type|Description|
+|----|-----------|
+|ID|03.07.01|
+|Related User Stories| US 03.01.01, US 03.06.01, US 03.07.01|
+|Name|Patient can use a system to add themselves to another device|
+|Actors|Patient|
+|Description|Patients can scan a QR code to add their account to another device.|
+|Related Use Cases| [03.01.01](#20), [03.06.01](#49)|
+|Pre-condition| User has an account|
+|Post-condition| User adds their account to another device.|
+|Trigger| | 
+|Basic Flow|1.Patient loads QR code. <br> 2. Patient scans QR code. <br> 3. Patient adds account to another device.|
+
 # 23
 |Type|Description|
 |----|-----------|
