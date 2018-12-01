@@ -1,6 +1,7 @@
 * Done by William, Joey 
 * Edited and revised by William, Joey, Jack, Tianqi, and Yuezhou
 * Hyperlinking done by William
+* Final revisions by William
 
 Requirements Specification:
 Describe, using detailed textual use cases, the tasks for using the application. For easier reference (such as in planning), number the use cases. This information will likely evolve and should be maintained up-to-date in your team wiki throughout the project.
@@ -590,17 +591,87 @@ Describe, using detailed textual use cases, the tasks for using the application.
 |ID|11.04.01 |
 |Refer to the process of creating a problem from [01.01.01](#1)|
 
+# 51
+| Type|Description|
+|------|---------------| 
+|ID| 11.05.01 |
+|Related User Stories| US 01.01.01, US 11.01.01|
+|Name| ChooseAvailableBodyLocations|
+|Actors| Patient|
+|Description| When creating a record, the patient wishes to select a body location |
+|Related Use Cases| [01.01.01](#1), [11.01.01](#42)|
+|Pre-condition| User is logged in and creating a record.|
+|Post-condition| Body location is added to a record or photograph.|
+|Trigger| Create record button selected|
+|Basic Flow| 1. User selects body location from dropdown menu. <br>2. System adds body location to record/photo. |
+
+# 52
+| Type|Description|
+|------|---------------| 
+|ID| 11.06.01 |
+|Related User Stories| US 01.01.01, US 11.01.01, US 11.05.01|
+|Name| AddBodyLocationPhotos|
+|Actors| Patient|
+|Description| When creating a record, the patient wishes to select a body location |
+|Related Use Cases| [01.01.01](#1), [11.01.01](#42), [11.05.01](#51)|
+|Pre-condition| User is logged in and adding a photo.|
+|Post-condition| Body location photo added.|
+|Trigger| Attach photo button selected|
+|Basic Flow| 1. User selects add a photo. <br> 2. System redirects to add a photo page. <br> 3.User selects body location from dropdown menu. <br>4. System adds body location to record/photo. |
+
+# 53
+| Type|Description|
+|------|---------------| 
+|ID| 11.07.01 |
+|Related User Stories| US 01.01.01, US 11.01.01, US 11.05.01, US 11.06.01|
+|Name| Remove Body Location Photo|
+|Actors| Patient|
+|Description| Patient wishes to remove a body location photo.|
+|Related Use Cases| [01.01.01](#1), [11.01.01](#42), [11.05.01](#51), [11.06.01](#52)|
+|Pre-condition| User is logged in and viewing a record.|
+|Post-condition| Body location photo is removed from a record.|
+|Trigger| Delete photo button clicked|
+|Basic Flow| 1. User selects body location photo from record. <br> 2. User selects delete button. <br> 3. System removes body location photo. |
+
+# 54
+| Type|Description|
+|------|---------------| 
+|ID| 11.08.01 |
+|Related User Stories| US 01.01.01, US 11.01.01, US 11.05.01, US 11.06.01, US 11.07.01, US 11.08.01|
+|Name| Add label to body location photos.|
+|Actors| Patient|
+|Description| When creating/viewing a record, the patient wishes to add a label to a body location photo.|
+|Related Use Cases| [01.01.01](#1), [11.01.01](#42), [11.05.01](#51), [11.06.01](#52), [11.07.01](#53)|
+|Pre-condition| User is logged in and creating/viewing a record.|
+|Post-condition| Label is added to body location photo.|
+|Trigger| Add label button clicked|
+|Basic Flow| 1. User enters label in text box and selects enter. <br>2. System adds label to body location photo.|
+
+# 55
+| Type|Description|
+|------|---------------| 
+|ID| 11.09.01 |
+|Related User Stories| US 01.01.01, US 11.01.01, US 11.05.01, US 11.06.01, US 11.07.01, US 11.08.01, US 11.09.01|
+|Name| Store body location photos locally and remotely.|
+|Actors| Patient|
+|Description| When adding a photo, the patient wishes them to be stored locally and remotely.|
+|Related Use Cases| [01.01.01](#1), [11.01.01](#42), [11.05.01](#51), [11.06.01](#52), [11.07.01](#53), [11.08.01](#54)|
+|Pre-condition| User is logged in and creating a record.|
+|Post-condition| Photo is stored locally and remotely.|
+|Trigger| Add photo button clicked|
+|Basic Flow| 1. User takes photo and selects submit. <br>2. System adds stores photo locally and remotely.|
+
 # 46
 |Type|Description|
 |----|-----------|
 |ID|12.01.01 |
-|Related User Stories| None|
-|Name|Encrypt password|
-|Actors|User|
-|Description|Password is hashed
-|Related Use Cases|  |
-|Trigger|User create or logging in to an account| 
-|Basic Flow|For creation:<br>1.System receive the password entered<br>2.System hashes the password<br>3.System saves it in the server<br>For log in:<br>1.System receive the password entered<br>2.System hashes the password<br>3.System checks if the hashed password is identical as the one in server|
+|Related User Stories| 12.01.01|
+|Name| ElasticSearch hosts application|
+|Actors|Sysadmin|
+|Description| Elastic search software hosts the application.|
+|Related Use Cases|None|
+|Trigger|None| 
+|Basic Flow|1. System accesses elastic search upon loading the application. |
 
 
 
