@@ -25,3 +25,6 @@ Welcome to the Name-Jeff wiki!
 
 ### Project Part 3
 * [UML](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/UML)
+
+### Project Parts 4 and 5
+* [Reuse Statements]
