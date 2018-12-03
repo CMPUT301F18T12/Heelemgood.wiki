@@ -27,4 +27,4 @@ Welcome to the Name-Jeff wiki!
 * [UML](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/UML)
 
 ### Project Parts 4 and 5
-* [Reuse Statements]
+* [Reuse Statements](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/Reuse-Statements)
