@@ -1,0 +1,32 @@
+|Place Picker| |
+|Author| Android |
+|Link| https://developers.google.com/places/android|
+|Licences| Creative Commons Attribution 3.0 License,  Apache License 2.0|
+|Last Updated| November 19, 2018|
+
+|JestDroid| |
+|Link| https://github.com/searchbox-io/Jest|
+|License| Apache License 2.0 |
+|Last Updated| August 13, 2018 |
+
+|ElasticSearch| |
+|Author| Shay Banon |
+|Link | https://www.elastic.co/products/elasticsearch|
+|License| Apache License 2.0 |
+|Last Updated | November 15, 2018 |
+
+|Android| |
+|Author| Google |
+|License| Apache License 2.0|
+|Last Updated| August 6, 2018 |
+
+| Google Map| |
+|Author | Google |
+|Link | https://maps.google.ca/|
+
+|Robotium | |
+|Link| https://github.com/RobotiumTech/robotium|
+|License| Apache License 2.0|
+|Last Updated| September 27, 2016 |
+
+
