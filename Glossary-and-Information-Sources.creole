@@ -21,3 +21,15 @@ Citation
 
 * Example Wiki and Format from https://github.com/CMPUT301W18T17. Last accessed on Oct 21, 2018
 
+* Example Testing: http://d.android.com/tools/testing
+
+* Robotium Testing Help https://www.youtube.com/watch?v=T_8euppCz3k Accessed 2018-11-18
+
+* Help with swiping https://stackoverflow.com/questions/17520750/list-view-item-swipe-left-and-swipe-right
+
+* Help with passing multiple parameters https://stackoverflow.com/questions/12069669/how-can-you-pass-multiple-primitive-parameters-to-asynctask
+
+* Help with converting images to base 64 strings https://stackoverflow.com/questions/4830711/how-to-convert-a-image-into-base64-string
+
+* Help with checking connection https://stackoverflow.com/questions/18375962/how-to-check-that-android-phone-is-not-connected-to-internet
+
