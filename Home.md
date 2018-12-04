@@ -28,3 +28,6 @@ Welcome to the Name-Jeff wiki!
 
 ### Project Parts 4 and 5
 * [Reuse Statements](https://github.com/CMPUT301F18T12/Name-Jeff/wiki/Reuse-Statements)
+
+### Project Parts 5
+* [Promotional Video] (https://www.powtoon.com/online-presentation/fnl07RzKl6R/?mode=movie#/)
