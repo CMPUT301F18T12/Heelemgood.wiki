@@ -1,1 +1,1 @@
-[Link Text](https://www.powtoon.com/online-presentation/fnl07RzKl6R/?mode=movie#/)
+[Video](https://www.powtoon.com/online-presentation/fnl07RzKl6R/?mode=movie#/)
